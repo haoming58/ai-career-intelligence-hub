@@ -2354,6 +2354,996 @@
       "updated_at": "2026-11-20T15:07:53Z",
       "url": "https://arxiv.org/abs/2611.27701"
     },
+    "arxiv:2611.28760": {
+      "evidence": "B",
+      "first_seen": "2026-11-30T20:16:53Z",
+      "history": [
+        {
+          "at": "2026-11-30T20:16:53Z",
+          "value": {
+            "evidence": "B",
+            "id": "arxiv:2611.28760",
+            "kind": "paper",
+            "location": "",
+            "organization": "Akshat Pandey, Dominic Cheng, Sidharth Sharma",
+            "published_at": "2026-11-21T12:09:36Z",
+            "region": "Global",
+            "source": "arxiv",
+            "status": "reference",
+            "summary": "",
+            "title": "Analytical Modeling and Optimal GPU Provisioning for Disaggregated LLM Inference",
+            "topics": [
+              "inference",
+              "research"
+            ],
+            "updated_at": "2026-11-21T12:09:36Z",
+            "url": "https://arxiv.org/abs/2611.28760"
+          }
+        }
+      ],
+      "id": "arxiv:2611.28760",
+      "kind": "paper",
+      "last_seen": "2026-11-30T20:16:53Z",
+      "location": "",
+      "organization": "Akshat Pandey, Dominic Cheng, Sidharth Sharma",
+      "published_at": "2026-11-21T12:09:36Z",
+      "region": "Global",
+      "source": "arxiv",
+      "status": "reference",
+      "summary": "",
+      "title": "Analytical Modeling and Optimal GPU Provisioning for Disaggregated LLM Inference",
+      "topics": [
+        "inference",
+        "research"
+      ],
+      "updated_at": "2026-11-21T12:09:36Z",
+      "url": "https://arxiv.org/abs/2611.28760"
+    },
+    "arxiv:2611.29104": {
+      "evidence": "B",
+      "first_seen": "2026-11-30T20:16:53Z",
+      "history": [
+        {
+          "at": "2026-11-30T20:16:53Z",
+          "value": {
+            "evidence": "B",
+            "id": "arxiv:2611.29104",
+            "kind": "paper",
+            "location": "",
+            "organization": "Jihui Yang, Wentai Wu, Jiahua Huang",
+            "published_at": "2026-11-22T00:00:01Z",
+            "region": "Global",
+            "source": "arxiv",
+            "status": "reference",
+            "summary": "",
+            "title": "When Does Decomposition Help? Empirical Study on Workload-Architecture Affinity in LLM Inference Serving",
+            "topics": [
+              "inference",
+              "research"
+            ],
+            "updated_at": "2026-11-22T00:00:01Z",
+            "url": "https://arxiv.org/abs/2611.29104"
+          }
+        }
+      ],
+      "id": "arxiv:2611.29104",
+      "kind": "paper",
+      "last_seen": "2026-11-30T20:16:53Z",
+      "location": "",
+      "organization": "Jihui Yang, Wentai Wu, Jiahua Huang",
+      "published_at": "2026-11-22T00:00:01Z",
+      "region": "Global",
+      "source": "arxiv",
+      "status": "reference",
+      "summary": "",
+      "title": "When Does Decomposition Help? Empirical Study on Workload-Architecture Affinity in LLM Inference Serving",
+      "topics": [
+        "inference",
+        "research"
+      ],
+      "updated_at": "2026-11-22T00:00:01Z",
+      "url": "https://arxiv.org/abs/2611.29104"
+    },
+    "arxiv:2611.29188": {
+      "evidence": "B",
+      "first_seen": "2026-11-30T20:16:53Z",
+      "history": [
+        {
+          "at": "2026-11-30T20:16:53Z",
+          "value": {
+            "evidence": "B",
+            "id": "arxiv:2611.29188",
+            "kind": "paper",
+            "location": "",
+            "organization": "Hassan Khodaiemehr, Khadijeh Bagheri, Chen Feng",
+            "published_at": "2026-11-22T03:29:13Z",
+            "region": "Global",
+            "source": "arxiv",
+            "status": "reference",
+            "summary": "",
+            "title": "Ziv Meets Sumcheck: Zero-Knowledge Proofs of Floating-Point LLM Inference",
+            "topics": [
+              "inference",
+              "research"
+            ],
+            "updated_at": "2026-11-22T03:29:13Z",
+            "url": "https://arxiv.org/abs/2611.29188"
+          }
+        }
+      ],
+      "id": "arxiv:2611.29188",
+      "kind": "paper",
+      "last_seen": "2026-11-30T20:16:53Z",
+      "location": "",
+      "organization": "Hassan Khodaiemehr, Khadijeh Bagheri, Chen Feng",
+      "published_at": "2026-11-22T03:29:13Z",
+      "region": "Global",
+      "source": "arxiv",
+      "status": "reference",
+      "summary": "",
+      "title": "Ziv Meets Sumcheck: Zero-Knowledge Proofs of Floating-Point LLM Inference",
+      "topics": [
+        "inference",
+        "research"
+      ],
+      "updated_at": "2026-11-22T03:29:13Z",
+      "url": "https://arxiv.org/abs/2611.29188"
+    },
+    "arxiv:2611.29244": {
+      "evidence": "B",
+      "first_seen": "2026-11-30T20:16:53Z",
+      "history": [
+        {
+          "at": "2026-11-30T20:16:53Z",
+          "value": {
+            "evidence": "B",
+            "id": "arxiv:2611.29244",
+            "kind": "paper",
+            "location": "",
+            "organization": "Honghui You, Haoping Yang, Wenzhe Wang",
+            "published_at": "2026-11-22T05:30:41Z",
+            "region": "Global",
+            "source": "arxiv",
+            "status": "reference",
+            "summary": "",
+            "title": "TurboFHE: An Efficient and Scalable Multi-GPU Framework for Homomorphic LLM Inference",
+            "topics": [
+              "inference",
+              "research"
+            ],
+            "updated_at": "2026-11-22T05:30:41Z",
+            "url": "https://arxiv.org/abs/2611.29244"
+          }
+        }
+      ],
+      "id": "arxiv:2611.29244",
+      "kind": "paper",
+      "last_seen": "2026-11-30T20:16:53Z",
+      "location": "",
+      "organization": "Honghui You, Haoping Yang, Wenzhe Wang",
+      "published_at": "2026-11-22T05:30:41Z",
+      "region": "Global",
+      "source": "arxiv",
+      "status": "reference",
+      "summary": "",
+      "title": "TurboFHE: An Efficient and Scalable Multi-GPU Framework for Homomorphic LLM Inference",
+      "topics": [
+        "inference",
+        "research"
+      ],
+      "updated_at": "2026-11-22T05:30:41Z",
+      "url": "https://arxiv.org/abs/2611.29244"
+    },
+    "arxiv:2611.29566": {
+      "evidence": "B",
+      "first_seen": "2026-11-30T20:16:53Z",
+      "history": [
+        {
+          "at": "2026-11-30T20:16:53Z",
+          "value": {
+            "evidence": "B",
+            "id": "arxiv:2611.29566",
+            "kind": "paper",
+            "location": "",
+            "organization": "Daojun Liang, Xiao Hong, Pei Zhang",
+            "published_at": "2026-11-22T15:44:05Z",
+            "region": "Global",
+            "source": "arxiv",
+            "status": "reference",
+            "summary": "",
+            "title": "Think Before You Forecast: Scaling Test-Time Compute for Time Series Forecasting",
+            "topics": [
+              "research",
+              "timeseries"
+            ],
+            "updated_at": "2026-11-22T15:44:05Z",
+            "url": "https://arxiv.org/abs/2611.29566"
+          }
+        }
+      ],
+      "id": "arxiv:2611.29566",
+      "kind": "paper",
+      "last_seen": "2026-11-30T20:16:53Z",
+      "location": "",
+      "organization": "Daojun Liang, Xiao Hong, Pei Zhang",
+      "published_at": "2026-11-22T15:44:05Z",
+      "region": "Global",
+      "source": "arxiv",
+      "status": "reference",
+      "summary": "",
+      "title": "Think Before You Forecast: Scaling Test-Time Compute for Time Series Forecasting",
+      "topics": [
+        "research",
+        "timeseries"
+      ],
+      "updated_at": "2026-11-22T15:44:05Z",
+      "url": "https://arxiv.org/abs/2611.29566"
+    },
+    "arxiv:2611.30685": {
+      "evidence": "B",
+      "first_seen": "2026-11-30T20:16:53Z",
+      "history": [
+        {
+          "at": "2026-11-30T20:16:53Z",
+          "value": {
+            "evidence": "B",
+            "id": "arxiv:2611.30685",
+            "kind": "paper",
+            "location": "",
+            "organization": "Issam Ait Yahia, Abdelkader El Mahdaouy, Ismail Berrada",
+            "published_at": "2026-11-23T13:39:07Z",
+            "region": "Global",
+            "source": "arxiv",
+            "status": "reference",
+            "summary": "",
+            "title": "How Many Parameters Does Forecasting Need? A Survey and Code-Level Audit of Lightweight Long-Term Time Series Forecasting",
+            "topics": [
+              "research",
+              "timeseries"
+            ],
+            "updated_at": "2026-11-23T13:39:07Z",
+            "url": "https://arxiv.org/abs/2611.30685"
+          }
+        }
+      ],
+      "id": "arxiv:2611.30685",
+      "kind": "paper",
+      "last_seen": "2026-11-30T20:16:53Z",
+      "location": "",
+      "organization": "Issam Ait Yahia, Abdelkader El Mahdaouy, Ismail Berrada",
+      "published_at": "2026-11-23T13:39:07Z",
+      "region": "Global",
+      "source": "arxiv",
+      "status": "reference",
+      "summary": "",
+      "title": "How Many Parameters Does Forecasting Need? A Survey and Code-Level Audit of Lightweight Long-Term Time Series Forecasting",
+      "topics": [
+        "research",
+        "timeseries"
+      ],
+      "updated_at": "2026-11-23T13:39:07Z",
+      "url": "https://arxiv.org/abs/2611.30685"
+    },
+    "arxiv:2611.31737": {
+      "evidence": "B",
+      "first_seen": "2026-11-30T20:16:53Z",
+      "history": [
+        {
+          "at": "2026-11-30T20:16:53Z",
+          "value": {
+            "evidence": "B",
+            "id": "arxiv:2611.31737",
+            "kind": "paper",
+            "location": "",
+            "organization": "Han-Yi Lin, Kieran Griperay, Qiang Zhou",
+            "published_at": "2026-11-24T00:49:10Z",
+            "region": "Global",
+            "source": "arxiv",
+            "status": "reference",
+            "summary": "",
+            "title": "GreenDynaMix: Thermal-Aware Dynamic Mixed-Precision MoE LLM Inference Systems",
+            "topics": [
+              "inference",
+              "research"
+            ],
+            "updated_at": "2026-11-24T00:49:10Z",
+            "url": "https://arxiv.org/abs/2611.31737"
+          }
+        }
+      ],
+      "id": "arxiv:2611.31737",
+      "kind": "paper",
+      "last_seen": "2026-11-30T20:16:53Z",
+      "location": "",
+      "organization": "Han-Yi Lin, Kieran Griperay, Qiang Zhou",
+      "published_at": "2026-11-24T00:49:10Z",
+      "region": "Global",
+      "source": "arxiv",
+      "status": "reference",
+      "summary": "",
+      "title": "GreenDynaMix: Thermal-Aware Dynamic Mixed-Precision MoE LLM Inference Systems",
+      "topics": [
+        "inference",
+        "research"
+      ],
+      "updated_at": "2026-11-24T00:49:10Z",
+      "url": "https://arxiv.org/abs/2611.31737"
+    },
+    "arxiv:2611.31905": {
+      "evidence": "B",
+      "first_seen": "2026-11-30T20:16:53Z",
+      "history": [
+        {
+          "at": "2026-11-30T20:16:53Z",
+          "value": {
+            "evidence": "B",
+            "id": "arxiv:2611.31905",
+            "kind": "paper",
+            "location": "",
+            "organization": "Yiqi Tang, Zhichen Lai, Yuxuan Yang",
+            "published_at": "2026-11-24T04:04:14Z",
+            "region": "Global",
+            "source": "arxiv",
+            "status": "reference",
+            "summary": "",
+            "title": "OrangeTree: A Linear and Tree-based Time Series Forecasting Model Supporting Multiple Input and Output Lengths",
+            "topics": [
+              "research",
+              "timeseries"
+            ],
+            "updated_at": "2026-11-24T04:04:14Z",
+            "url": "https://arxiv.org/abs/2611.31905"
+          }
+        }
+      ],
+      "id": "arxiv:2611.31905",
+      "kind": "paper",
+      "last_seen": "2026-11-30T20:16:53Z",
+      "location": "",
+      "organization": "Yiqi Tang, Zhichen Lai, Yuxuan Yang",
+      "published_at": "2026-11-24T04:04:14Z",
+      "region": "Global",
+      "source": "arxiv",
+      "status": "reference",
+      "summary": "",
+      "title": "OrangeTree: A Linear and Tree-based Time Series Forecasting Model Supporting Multiple Input and Output Lengths",
+      "topics": [
+        "research",
+        "timeseries"
+      ],
+      "updated_at": "2026-11-24T04:04:14Z",
+      "url": "https://arxiv.org/abs/2611.31905"
+    },
+    "arxiv:2611.31937": {
+      "evidence": "B",
+      "first_seen": "2026-11-30T20:16:53Z",
+      "history": [
+        {
+          "at": "2026-11-30T20:16:53Z",
+          "value": {
+            "evidence": "B",
+            "id": "arxiv:2611.31937",
+            "kind": "paper",
+            "location": "",
+            "organization": "Weiying Wang, Yuanyang Xiang, Zhiwei Zhang",
+            "published_at": "2026-11-24T04:41:59Z",
+            "region": "Global",
+            "source": "arxiv",
+            "status": "reference",
+            "summary": "",
+            "title": "Native Block-Quantized Matrix Multiplication and Explicit K/V Residency with Dual-View Access for LLM Inference on RISC-V Vector Processors",
+            "topics": [
+              "inference",
+              "research"
+            ],
+            "updated_at": "2026-11-24T04:41:59Z",
+            "url": "https://arxiv.org/abs/2611.31937"
+          }
+        }
+      ],
+      "id": "arxiv:2611.31937",
+      "kind": "paper",
+      "last_seen": "2026-11-30T20:16:53Z",
+      "location": "",
+      "organization": "Weiying Wang, Yuanyang Xiang, Zhiwei Zhang",
+      "published_at": "2026-11-24T04:41:59Z",
+      "region": "Global",
+      "source": "arxiv",
+      "status": "reference",
+      "summary": "",
+      "title": "Native Block-Quantized Matrix Multiplication and Explicit K/V Residency with Dual-View Access for LLM Inference on RISC-V Vector Processors",
+      "topics": [
+        "inference",
+        "research"
+      ],
+      "updated_at": "2026-11-24T04:41:59Z",
+      "url": "https://arxiv.org/abs/2611.31937"
+    },
+    "arxiv:2611.31970": {
+      "evidence": "B",
+      "first_seen": "2026-11-30T20:16:53Z",
+      "history": [
+        {
+          "at": "2026-11-30T20:16:53Z",
+          "value": {
+            "evidence": "B",
+            "id": "arxiv:2611.31970",
+            "kind": "paper",
+            "location": "",
+            "organization": "Lin Zhang, Zilin Li, Jingmei Zhao",
+            "published_at": "2026-11-24T05:20:34Z",
+            "region": "Global",
+            "source": "arxiv",
+            "status": "reference",
+            "summary": "",
+            "title": "Predict Backbone, Graft Dynamics: A Decoupled Paradigm for Time Series Forecasting",
+            "topics": [
+              "research",
+              "timeseries"
+            ],
+            "updated_at": "2026-11-24T05:20:34Z",
+            "url": "https://arxiv.org/abs/2611.31970"
+          }
+        }
+      ],
+      "id": "arxiv:2611.31970",
+      "kind": "paper",
+      "last_seen": "2026-11-30T20:16:53Z",
+      "location": "",
+      "organization": "Lin Zhang, Zilin Li, Jingmei Zhao",
+      "published_at": "2026-11-24T05:20:34Z",
+      "region": "Global",
+      "source": "arxiv",
+      "status": "reference",
+      "summary": "",
+      "title": "Predict Backbone, Graft Dynamics: A Decoupled Paradigm for Time Series Forecasting",
+      "topics": [
+        "research",
+        "timeseries"
+      ],
+      "updated_at": "2026-11-24T05:20:34Z",
+      "url": "https://arxiv.org/abs/2611.31970"
+    },
+    "arxiv:2611.32295": {
+      "evidence": "B",
+      "first_seen": "2026-11-30T20:16:53Z",
+      "history": [
+        {
+          "at": "2026-11-30T20:16:53Z",
+          "value": {
+            "evidence": "B",
+            "id": "arxiv:2611.32295",
+            "kind": "paper",
+            "location": "",
+            "organization": "Naoto Sugiura, Hiroki Matsutani",
+            "published_at": "2026-11-24T09:55:02Z",
+            "region": "Global",
+            "source": "arxiv",
+            "status": "reference",
+            "summary": "",
+            "title": "Norn: Context-Length-Aware Optimization of Weight and KV Cache Placement for Offloaded LLM Inference",
+            "topics": [
+              "inference",
+              "research"
+            ],
+            "updated_at": "2026-11-24T09:55:02Z",
+            "url": "https://arxiv.org/abs/2611.32295"
+          }
+        }
+      ],
+      "id": "arxiv:2611.32295",
+      "kind": "paper",
+      "last_seen": "2026-11-30T20:16:53Z",
+      "location": "",
+      "organization": "Naoto Sugiura, Hiroki Matsutani",
+      "published_at": "2026-11-24T09:55:02Z",
+      "region": "Global",
+      "source": "arxiv",
+      "status": "reference",
+      "summary": "",
+      "title": "Norn: Context-Length-Aware Optimization of Weight and KV Cache Placement for Offloaded LLM Inference",
+      "topics": [
+        "inference",
+        "research"
+      ],
+      "updated_at": "2026-11-24T09:55:02Z",
+      "url": "https://arxiv.org/abs/2611.32295"
+    },
+    "arxiv:2611.32634": {
+      "evidence": "B",
+      "first_seen": "2026-11-30T20:16:53Z",
+      "history": [
+        {
+          "at": "2026-11-30T20:16:53Z",
+          "value": {
+            "evidence": "B",
+            "id": "arxiv:2611.32634",
+            "kind": "paper",
+            "location": "",
+            "organization": "Ding Shi, Wei Wu, Jiayuan Chen",
+            "published_at": "2026-11-24T13:56:15Z",
+            "region": "Global",
+            "source": "arxiv",
+            "status": "reference",
+            "summary": "",
+            "title": "ModelLess: A Serverless System for Multi-Tier LLM Inference on Shared GPUs",
+            "topics": [
+              "inference",
+              "research"
+            ],
+            "updated_at": "2026-11-24T13:56:15Z",
+            "url": "https://arxiv.org/abs/2611.32634"
+          }
+        }
+      ],
+      "id": "arxiv:2611.32634",
+      "kind": "paper",
+      "last_seen": "2026-11-30T20:16:53Z",
+      "location": "",
+      "organization": "Ding Shi, Wei Wu, Jiayuan Chen",
+      "published_at": "2026-11-24T13:56:15Z",
+      "region": "Global",
+      "source": "arxiv",
+      "status": "reference",
+      "summary": "",
+      "title": "ModelLess: A Serverless System for Multi-Tier LLM Inference on Shared GPUs",
+      "topics": [
+        "inference",
+        "research"
+      ],
+      "updated_at": "2026-11-24T13:56:15Z",
+      "url": "https://arxiv.org/abs/2611.32634"
+    },
+    "arxiv:2611.32873": {
+      "evidence": "B",
+      "first_seen": "2026-11-30T20:16:53Z",
+      "history": [
+        {
+          "at": "2026-11-30T20:16:53Z",
+          "value": {
+            "evidence": "B",
+            "id": "arxiv:2611.32873",
+            "kind": "paper",
+            "location": "",
+            "organization": "Natalia Frumkin, Alireza Khodamoradi, Kristof Denolf",
+            "published_at": "2026-11-24T16:06:53Z",
+            "region": "Global",
+            "source": "arxiv",
+            "status": "reference",
+            "summary": "",
+            "title": "MXFP4 for LLM Inference: Complementary Post-Training Quantization Techniques and Their Interactions",
+            "topics": [
+              "inference",
+              "research"
+            ],
+            "updated_at": "2026-11-24T16:06:53Z",
+            "url": "https://arxiv.org/abs/2611.32873"
+          }
+        }
+      ],
+      "id": "arxiv:2611.32873",
+      "kind": "paper",
+      "last_seen": "2026-11-30T20:16:53Z",
+      "location": "",
+      "organization": "Natalia Frumkin, Alireza Khodamoradi, Kristof Denolf",
+      "published_at": "2026-11-24T16:06:53Z",
+      "region": "Global",
+      "source": "arxiv",
+      "status": "reference",
+      "summary": "",
+      "title": "MXFP4 for LLM Inference: Complementary Post-Training Quantization Techniques and Their Interactions",
+      "topics": [
+        "inference",
+        "research"
+      ],
+      "updated_at": "2026-11-24T16:06:53Z",
+      "url": "https://arxiv.org/abs/2611.32873"
+    },
+    "arxiv:2611.33691": {
+      "evidence": "B",
+      "first_seen": "2026-11-30T20:16:53Z",
+      "history": [
+        {
+          "at": "2026-11-30T20:16:53Z",
+          "value": {
+            "evidence": "B",
+            "id": "arxiv:2611.33691",
+            "kind": "paper",
+            "location": "",
+            "organization": "Kangbo Bai, Zhonghua Mu, Hongze Zhou",
+            "published_at": "2026-11-25T02:56:00Z",
+            "region": "Global",
+            "source": "arxiv",
+            "status": "reference",
+            "summary": "",
+            "title": "L2C2: Enhancing Large-scale Chiplets for Agent Long-Context LLM Inference with Sparse and Distributed Attention",
+            "topics": [
+              "inference",
+              "research"
+            ],
+            "updated_at": "2026-11-25T02:56:00Z",
+            "url": "https://arxiv.org/abs/2611.33691"
+          }
+        }
+      ],
+      "id": "arxiv:2611.33691",
+      "kind": "paper",
+      "last_seen": "2026-11-30T20:16:53Z",
+      "location": "",
+      "organization": "Kangbo Bai, Zhonghua Mu, Hongze Zhou",
+      "published_at": "2026-11-25T02:56:00Z",
+      "region": "Global",
+      "source": "arxiv",
+      "status": "reference",
+      "summary": "",
+      "title": "L2C2: Enhancing Large-scale Chiplets for Agent Long-Context LLM Inference with Sparse and Distributed Attention",
+      "topics": [
+        "inference",
+        "research"
+      ],
+      "updated_at": "2026-11-25T02:56:00Z",
+      "url": "https://arxiv.org/abs/2611.33691"
+    },
+    "arxiv:2611.34584": {
+      "evidence": "B",
+      "first_seen": "2026-11-30T20:16:53Z",
+      "history": [
+        {
+          "at": "2026-11-30T20:16:53Z",
+          "value": {
+            "evidence": "B",
+            "id": "arxiv:2611.34584",
+            "kind": "paper",
+            "location": "",
+            "organization": "Sentao Miao, Tianjiao Nie, Yuan Zhou",
+            "published_at": "2026-11-25T15:45:44Z",
+            "region": "Global",
+            "source": "arxiv",
+            "status": "reference",
+            "summary": "",
+            "title": "Routing and Cache Retention for Multi-Turn LLM Inference: Theory and Implementation",
+            "topics": [
+              "inference",
+              "research"
+            ],
+            "updated_at": "2026-11-25T15:45:44Z",
+            "url": "https://arxiv.org/abs/2611.34584"
+          }
+        }
+      ],
+      "id": "arxiv:2611.34584",
+      "kind": "paper",
+      "last_seen": "2026-11-30T20:16:53Z",
+      "location": "",
+      "organization": "Sentao Miao, Tianjiao Nie, Yuan Zhou",
+      "published_at": "2026-11-25T15:45:44Z",
+      "region": "Global",
+      "source": "arxiv",
+      "status": "reference",
+      "summary": "",
+      "title": "Routing and Cache Retention for Multi-Turn LLM Inference: Theory and Implementation",
+      "topics": [
+        "inference",
+        "research"
+      ],
+      "updated_at": "2026-11-25T15:45:44Z",
+      "url": "https://arxiv.org/abs/2611.34584"
+    },
+    "arxiv:2611.34630": {
+      "evidence": "B",
+      "first_seen": "2026-11-30T20:16:53Z",
+      "history": [
+        {
+          "at": "2026-11-30T20:16:53Z",
+          "value": {
+            "evidence": "B",
+            "id": "arxiv:2611.34630",
+            "kind": "paper",
+            "location": "",
+            "organization": "Yifan Wang, Zetao Guo, You Xiao",
+            "published_at": "2026-11-25T16:16:59Z",
+            "region": "Global",
+            "source": "arxiv",
+            "status": "reference",
+            "summary": "",
+            "title": "A Differential Computing Accelerator for LLM Inference Leveraging Bit-Slice Transition Sparsity",
+            "topics": [
+              "inference",
+              "research"
+            ],
+            "updated_at": "2026-11-25T16:16:59Z",
+            "url": "https://arxiv.org/abs/2611.34630"
+          }
+        }
+      ],
+      "id": "arxiv:2611.34630",
+      "kind": "paper",
+      "last_seen": "2026-11-30T20:16:53Z",
+      "location": "",
+      "organization": "Yifan Wang, Zetao Guo, You Xiao",
+      "published_at": "2026-11-25T16:16:59Z",
+      "region": "Global",
+      "source": "arxiv",
+      "status": "reference",
+      "summary": "",
+      "title": "A Differential Computing Accelerator for LLM Inference Leveraging Bit-Slice Transition Sparsity",
+      "topics": [
+        "inference",
+        "research"
+      ],
+      "updated_at": "2026-11-25T16:16:59Z",
+      "url": "https://arxiv.org/abs/2611.34630"
+    },
+    "arxiv:2611.35524": {
+      "evidence": "B",
+      "first_seen": "2026-11-30T20:16:53Z",
+      "history": [
+        {
+          "at": "2026-11-30T20:16:53Z",
+          "value": {
+            "evidence": "B",
+            "id": "arxiv:2611.35524",
+            "kind": "paper",
+            "location": "",
+            "organization": "Yichen Long, Xiaoyu Hao, Hongyang Pan",
+            "published_at": "2026-11-26T04:29:10Z",
+            "region": "Global",
+            "source": "arxiv",
+            "status": "reference",
+            "summary": "",
+            "title": "Upright DRAM on Logic: Edge-Connected Memory Cubes for Bandwidth-Bound LLM Inference",
+            "topics": [
+              "inference",
+              "research"
+            ],
+            "updated_at": "2026-11-26T04:29:10Z",
+            "url": "https://arxiv.org/abs/2611.35524"
+          }
+        }
+      ],
+      "id": "arxiv:2611.35524",
+      "kind": "paper",
+      "last_seen": "2026-11-30T20:16:53Z",
+      "location": "",
+      "organization": "Yichen Long, Xiaoyu Hao, Hongyang Pan",
+      "published_at": "2026-11-26T04:29:10Z",
+      "region": "Global",
+      "source": "arxiv",
+      "status": "reference",
+      "summary": "",
+      "title": "Upright DRAM on Logic: Edge-Connected Memory Cubes for Bandwidth-Bound LLM Inference",
+      "topics": [
+        "inference",
+        "research"
+      ],
+      "updated_at": "2026-11-26T04:29:10Z",
+      "url": "https://arxiv.org/abs/2611.35524"
+    },
+    "arxiv:2611.35724": {
+      "evidence": "B",
+      "first_seen": "2026-11-30T20:16:53Z",
+      "history": [
+        {
+          "at": "2026-11-30T20:16:53Z",
+          "value": {
+            "evidence": "B",
+            "id": "arxiv:2611.35724",
+            "kind": "paper",
+            "location": "",
+            "organization": "Yuki Harada, Manuel Aleixandre, Manabu Okumura",
+            "published_at": "2026-11-26T08:08:42Z",
+            "region": "Global",
+            "source": "arxiv",
+            "status": "reference",
+            "summary": "",
+            "title": "Odor Map by LLM Inference of Verbal Descriptions",
+            "topics": [
+              "inference",
+              "research"
+            ],
+            "updated_at": "2026-11-26T08:08:42Z",
+            "url": "https://arxiv.org/abs/2611.35724"
+          }
+        }
+      ],
+      "id": "arxiv:2611.35724",
+      "kind": "paper",
+      "last_seen": "2026-11-30T20:16:53Z",
+      "location": "",
+      "organization": "Yuki Harada, Manuel Aleixandre, Manabu Okumura",
+      "published_at": "2026-11-26T08:08:42Z",
+      "region": "Global",
+      "source": "arxiv",
+      "status": "reference",
+      "summary": "",
+      "title": "Odor Map by LLM Inference of Verbal Descriptions",
+      "topics": [
+        "inference",
+        "research"
+      ],
+      "updated_at": "2026-11-26T08:08:42Z",
+      "url": "https://arxiv.org/abs/2611.35724"
+    },
+    "arxiv:2611.36174": {
+      "evidence": "B",
+      "first_seen": "2026-11-30T20:16:53Z",
+      "history": [
+        {
+          "at": "2026-11-30T20:16:53Z",
+          "value": {
+            "evidence": "B",
+            "id": "arxiv:2611.36174",
+            "kind": "paper",
+            "location": "",
+            "organization": "Xinhua Miao, Bowei Yang, Zhengong Cai",
+            "published_at": "2026-11-26T14:38:21Z",
+            "region": "Global",
+            "source": "arxiv",
+            "status": "reference",
+            "summary": "",
+            "title": "TS-RSI: Recursive Self-Improvement in Long-Term Time Series Forecasting",
+            "topics": [
+              "research",
+              "timeseries"
+            ],
+            "updated_at": "2026-11-26T14:38:21Z",
+            "url": "https://arxiv.org/abs/2611.36174"
+          }
+        }
+      ],
+      "id": "arxiv:2611.36174",
+      "kind": "paper",
+      "last_seen": "2026-11-30T20:16:53Z",
+      "location": "",
+      "organization": "Xinhua Miao, Bowei Yang, Zhengong Cai",
+      "published_at": "2026-11-26T14:38:21Z",
+      "region": "Global",
+      "source": "arxiv",
+      "status": "reference",
+      "summary": "",
+      "title": "TS-RSI: Recursive Self-Improvement in Long-Term Time Series Forecasting",
+      "topics": [
+        "research",
+        "timeseries"
+      ],
+      "updated_at": "2026-11-26T14:38:21Z",
+      "url": "https://arxiv.org/abs/2611.36174"
+    },
+    "arxiv:2611.36929": {
+      "evidence": "B",
+      "first_seen": "2026-11-30T20:16:53Z",
+      "history": [
+        {
+          "at": "2026-11-30T20:16:53Z",
+          "value": {
+            "evidence": "B",
+            "id": "arxiv:2611.36929",
+            "kind": "paper",
+            "location": "",
+            "organization": "Yuanwu Zhu, Yanpeng Hu, Jingwei Sun",
+            "published_at": "2026-11-27T05:43:59Z",
+            "region": "Global",
+            "source": "arxiv",
+            "status": "reference",
+            "summary": "",
+            "title": "HBFresh: Selective Refresh Management for LLM Inference on High-Bandwidth Flash",
+            "topics": [
+              "inference",
+              "research"
+            ],
+            "updated_at": "2026-11-27T05:43:59Z",
+            "url": "https://arxiv.org/abs/2611.36929"
+          }
+        }
+      ],
+      "id": "arxiv:2611.36929",
+      "kind": "paper",
+      "last_seen": "2026-11-30T20:16:53Z",
+      "location": "",
+      "organization": "Yuanwu Zhu, Yanpeng Hu, Jingwei Sun",
+      "published_at": "2026-11-27T05:43:59Z",
+      "region": "Global",
+      "source": "arxiv",
+      "status": "reference",
+      "summary": "",
+      "title": "HBFresh: Selective Refresh Management for LLM Inference on High-Bandwidth Flash",
+      "topics": [
+        "inference",
+        "research"
+      ],
+      "updated_at": "2026-11-27T05:43:59Z",
+      "url": "https://arxiv.org/abs/2611.36929"
+    },
+    "arxiv:2611.37305": {
+      "evidence": "B",
+      "first_seen": "2026-11-30T20:16:53Z",
+      "history": [
+        {
+          "at": "2026-11-30T20:16:53Z",
+          "value": {
+            "evidence": "B",
+            "id": "arxiv:2611.37305",
+            "kind": "paper",
+            "location": "",
+            "organization": "Jierui Li, Zhuodong Liu, Weidong Tang",
+            "published_at": "2026-11-27T11:34:55Z",
+            "region": "Global",
+            "source": "arxiv",
+            "status": "reference",
+            "summary": "",
+            "title": "Unmix Drift: Component-Wise Drift Representation for Online Time Series Forecasting under Delayed Feedback",
+            "topics": [
+              "research",
+              "timeseries"
+            ],
+            "updated_at": "2026-11-27T11:34:55Z",
+            "url": "https://arxiv.org/abs/2611.37305"
+          }
+        }
+      ],
+      "id": "arxiv:2611.37305",
+      "kind": "paper",
+      "last_seen": "2026-11-30T20:16:53Z",
+      "location": "",
+      "organization": "Jierui Li, Zhuodong Liu, Weidong Tang",
+      "published_at": "2026-11-27T11:34:55Z",
+      "region": "Global",
+      "source": "arxiv",
+      "status": "reference",
+      "summary": "",
+      "title": "Unmix Drift: Component-Wise Drift Representation for Online Time Series Forecasting under Delayed Feedback",
+      "topics": [
+        "research",
+        "timeseries"
+      ],
+      "updated_at": "2026-11-27T11:34:55Z",
+      "url": "https://arxiv.org/abs/2611.37305"
+    },
+    "arxiv:2611.37426": {
+      "evidence": "B",
+      "first_seen": "2026-11-30T20:16:53Z",
+      "history": [
+        {
+          "at": "2026-11-30T20:16:53Z",
+          "value": {
+            "evidence": "B",
+            "id": "arxiv:2611.37426",
+            "kind": "paper",
+            "location": "",
+            "organization": "Madhumitha Basetti, Vishva Ranjan Singh, Devashree Tripathy",
+            "published_at": "2026-11-27T13:18:59Z",
+            "region": "Global",
+            "source": "arxiv",
+            "status": "reference",
+            "summary": "",
+            "title": "GPUFREELINSCALELLM: Architecting Memory Hierarchy for Scalable LLM Inference on SIMD Multicores",
+            "topics": [
+              "inference",
+              "research"
+            ],
+            "updated_at": "2026-11-27T13:18:59Z",
+            "url": "https://arxiv.org/abs/2611.37426"
+          }
+        }
+      ],
+      "id": "arxiv:2611.37426",
+      "kind": "paper",
+      "last_seen": "2026-11-30T20:16:53Z",
+      "location": "",
+      "organization": "Madhumitha Basetti, Vishva Ranjan Singh, Devashree Tripathy",
+      "published_at": "2026-11-27T13:18:59Z",
+      "region": "Global",
+      "source": "arxiv",
+      "status": "reference",
+      "summary": "",
+      "title": "GPUFREELINSCALELLM: Architecting Memory Hierarchy for Scalable LLM Inference on SIMD Multicores",
+      "topics": [
+        "inference",
+        "research"
+      ],
+      "updated_at": "2026-11-27T13:18:59Z",
+      "url": "https://arxiv.org/abs/2611.37426"
+    },
     "baidu:J100728": {
       "evidence": "A",
       "first_seen": "2026-11-11T19:30:02Z",
@@ -3932,11 +4922,33 @@
             "updated_at": "2026-10-05T14:25:02Z",
             "url": "https://github.com/amazon-science/chronos-forecasting"
           }
+        },
+        {
+          "at": "2026-11-30T20:16:53Z",
+          "value": {
+            "evidence": "A",
+            "id": "github:amazon-science/chronos-forecasting",
+            "kind": "project",
+            "location": "",
+            "organization": "amazon-science",
+            "published_at": "2024-02-23T10:35:42Z",
+            "region": "Global",
+            "source": "github",
+            "status": "reference",
+            "summary": "Amazon Science 的预训练时序预测模型与推理接口。可用于概率预测和零样本基准。",
+            "title": "amazon-science/chronos-forecasting",
+            "topics": [
+              "timeseries",
+              "research"
+            ],
+            "updated_at": "2026-11-30T15:20:13Z",
+            "url": "https://github.com/amazon-science/chronos-forecasting"
+          }
         }
       ],
       "id": "github:amazon-science/chronos-forecasting",
       "kind": "project",
-      "last_seen": "2026-11-23T19:15:37Z",
+      "last_seen": "2026-11-30T20:16:53Z",
       "location": "",
       "organization": "amazon-science",
       "published_at": "2024-02-23T10:35:42Z",
@@ -3949,7 +4961,7 @@
         "timeseries",
         "research"
       ],
-      "updated_at": "2026-10-05T14:25:02Z",
+      "updated_at": "2026-11-30T15:20:13Z",
       "url": "https://github.com/amazon-science/chronos-forecasting"
     },
     "github:nvlabs/sionna": {
@@ -4003,7 +5015,7 @@
       ],
       "id": "github:nvlabs/sionna",
       "kind": "project",
-      "last_seen": "2026-11-23T19:15:37Z",
+      "last_seen": "2026-11-30T20:16:53Z",
       "location": "",
       "organization": "NVlabs",
       "published_at": "2022-02-15T19:55:30Z",
@@ -4070,7 +5082,7 @@
       ],
       "id": "github:qwenlm/qwen3",
       "kind": "project",
-      "last_seen": "2026-11-23T19:15:37Z",
+      "last_seen": "2026-11-30T20:16:53Z",
       "location": "",
       "organization": "QwenLM",
       "published_at": "2024-02-05T05:45:08Z",
@@ -4221,11 +5233,33 @@
             "updated_at": "2026-11-23T18:15:07Z",
             "url": "https://github.com/vllm-project/vllm"
           }
+        },
+        {
+          "at": "2026-11-30T20:16:53Z",
+          "value": {
+            "evidence": "A",
+            "id": "github:vllm-project/vllm",
+            "kind": "project",
+            "location": "",
+            "organization": "vllm-project",
+            "published_at": "2023-02-09T11:23:20Z",
+            "region": "Global",
+            "source": "github",
+            "status": "reference",
+            "summary": "大模型推理与服务引擎，可用于测试吞吐、排队延迟与 KV 缓存行为。",
+            "title": "vllm-project/vllm",
+            "topics": [
+              "inference",
+              "mle"
+            ],
+            "updated_at": "2026-11-30T19:24:26Z",
+            "url": "https://github.com/vllm-project/vllm"
+          }
         }
       ],
       "id": "github:vllm-project/vllm",
       "kind": "project",
-      "last_seen": "2026-11-23T19:15:37Z",
+      "last_seen": "2026-11-30T20:16:53Z",
       "location": "",
       "organization": "vllm-project",
       "published_at": "2023-02-09T11:23:20Z",
@@ -4238,7 +5272,7 @@
         "inference",
         "mle"
       ],
-      "updated_at": "2026-11-23T18:15:07Z",
+      "updated_at": "2026-11-30T19:24:26Z",
       "url": "https://github.com/vllm-project/vllm"
     },
     "govcn:ai-plus-2025": {
@@ -4335,7 +5369,7 @@
       ],
       "id": "govuk:artificial-intelligence-sector-study-2025",
       "kind": "report",
-      "last_seen": "2026-11-23T19:15:37Z",
+      "last_seen": "2026-11-30T20:16:53Z",
       "location": "",
       "organization": "GOV.UK",
       "published_at": "2026-10-29T16:41:56+00:00",
@@ -4381,7 +5415,7 @@
       ],
       "id": "greenhouse:alphagrepsecurities:5335169002",
       "kind": "job",
-      "last_seen": "2026-11-23T19:15:37Z",
+      "last_seen": "2026-11-30T20:16:53Z",
       "location": "Shanghai",
       "organization": "AlphaGrep",
       "published_at": "2021-07-14T04:17:58-04:00",
@@ -4469,7 +5503,7 @@
       ],
       "id": "greenhouse:anthropic:4938436008",
       "kind": "job",
-      "last_seen": "2026-11-23T19:15:37Z",
+      "last_seen": "2026-11-30T20:16:53Z",
       "location": "London, UK",
       "organization": "Anthropic",
       "published_at": "2025-09-30T16:38:17-04:00",
@@ -4601,7 +5635,7 @@
       ],
       "id": "greenhouse:anthropic:5115935008",
       "kind": "job",
-      "last_seen": "2026-11-23T19:15:37Z",
+      "last_seen": "2026-11-30T20:16:53Z",
       "location": "London, UK",
       "organization": "Anthropic",
       "published_at": "2026-02-11T12:34:39-05:00",
@@ -4668,7 +5702,7 @@
       ],
       "id": "greenhouse:anthropic:5119713008",
       "kind": "job",
-      "last_seen": "2026-11-23T19:15:37Z",
+      "last_seen": "2026-11-30T20:16:53Z",
       "location": "London, UK",
       "organization": "Anthropic",
       "published_at": "2026-02-16T19:22:51-05:00",
@@ -4736,7 +5770,7 @@
       ],
       "id": "greenhouse:anthropic:5198074008",
       "kind": "job",
-      "last_seen": "2026-11-23T19:15:37Z",
+      "last_seen": "2026-11-30T20:16:53Z",
       "location": "London, UK",
       "organization": "Anthropic",
       "published_at": "2026-04-23T10:43:13-04:00",
@@ -4891,7 +5925,7 @@
       ],
       "id": "greenhouse:anthropic:5385634008",
       "kind": "job",
-      "last_seen": "2026-11-23T19:15:37Z",
+      "last_seen": "2026-11-30T20:16:53Z",
       "location": "London, UK",
       "organization": "Anthropic",
       "published_at": "2026-08-13T11:33:27-04:00",
@@ -4957,7 +5991,7 @@
       ],
       "id": "greenhouse:anthropic:5423029008",
       "kind": "job",
-      "last_seen": "2026-11-23T19:15:37Z",
+      "last_seen": "2026-11-30T20:16:53Z",
       "location": "London, UK",
       "organization": "Anthropic",
       "published_at": "2026-09-14T05:07:58-04:00",
@@ -5023,7 +6057,7 @@
       ],
       "id": "greenhouse:anthropic:5432575008",
       "kind": "job",
-      "last_seen": "2026-11-23T19:15:37Z",
+      "last_seen": "2026-11-30T20:16:53Z",
       "location": "London, UK",
       "organization": "Anthropic",
       "published_at": "2026-09-23T05:01:26-04:00",
@@ -5177,7 +6211,7 @@
       ],
       "id": "greenhouse:anthropic:5440821008",
       "kind": "job",
-      "last_seen": "2026-11-23T19:15:37Z",
+      "last_seen": "2026-11-30T20:16:53Z",
       "location": "London, UK",
       "organization": "Anthropic",
       "published_at": "2026-10-13T07:46:09-04:00",
@@ -5243,7 +6277,7 @@
       ],
       "id": "greenhouse:anthropic:5445760008",
       "kind": "job",
-      "last_seen": "2026-11-23T19:15:37Z",
+      "last_seen": "2026-11-30T20:16:53Z",
       "location": "London, UK",
       "organization": "Anthropic",
       "published_at": "2026-10-06T16:06:00-04:00",
@@ -5288,7 +6322,7 @@
       ],
       "id": "greenhouse:anthropic:5477416008",
       "kind": "job",
-      "last_seen": "2026-11-23T19:15:37Z",
+      "last_seen": "2026-11-30T20:16:53Z",
       "location": "London, UK",
       "organization": "Anthropic",
       "published_at": "2026-11-16T16:28:41-05:00",
@@ -5333,7 +6367,7 @@
       ],
       "id": "greenhouse:axq:5215193004",
       "kind": "job",
-      "last_seen": "2026-11-23T19:15:37Z",
+      "last_seen": "2026-11-30T20:16:53Z",
       "location": "Beijing; Shanghai",
       "organization": "安贤投资（AXQ Capital）",
       "published_at": "2024-06-25T05:09:41-04:00",
@@ -5379,7 +6413,7 @@
       ],
       "id": "greenhouse:axq:5635911004",
       "kind": "job",
-      "last_seen": "2026-11-23T19:15:37Z",
+      "last_seen": "2026-11-30T20:16:53Z",
       "location": "Shanghai",
       "organization": "安贤投资（AXQ Capital）",
       "published_at": "2025-08-31T08:52:54-04:00",
@@ -5425,7 +6459,7 @@
       ],
       "id": "greenhouse:axq:5636192004",
       "kind": "job",
-      "last_seen": "2026-11-23T19:15:37Z",
+      "last_seen": "2026-11-30T20:16:53Z",
       "location": "Shanghai",
       "organization": "安贤投资（AXQ Capital）",
       "published_at": "2025-08-31T08:28:33-04:00",
@@ -5470,7 +6504,7 @@
       ],
       "id": "greenhouse:axq:6147008004",
       "kind": "job",
-      "last_seen": "2026-11-23T19:15:37Z",
+      "last_seen": "2026-11-30T20:16:53Z",
       "location": "Shanghai",
       "organization": "安贤投资（AXQ Capital）",
       "published_at": "2026-08-19T06:04:59-04:00",
@@ -5515,7 +6549,7 @@
       ],
       "id": "greenhouse:axq:6225198004",
       "kind": "job",
-      "last_seen": "2026-11-23T19:15:37Z",
+      "last_seen": "2026-11-30T20:16:53Z",
       "location": "Beijing",
       "organization": "安贤投资（AXQ Capital）",
       "published_at": "2026-10-15T06:05:46-04:00",
@@ -5627,7 +6661,7 @@
       ],
       "id": "greenhouse:rzr:4146505009",
       "kind": "job",
-      "last_seen": "2026-11-23T19:15:37Z",
+      "last_seen": "2026-11-30T20:16:53Z",
       "location": "Beijing, China",
       "organization": "RZR Global",
       "published_at": "2026-02-23T23:54:41-05:00",
@@ -5739,7 +6773,7 @@
       ],
       "id": "greenhouse:sesai:4186609005",
       "kind": "job",
-      "last_seen": "2026-11-23T19:15:37Z",
+      "last_seen": "2026-11-30T20:16:53Z",
       "location": "Shanghai, China",
       "organization": "SES AI",
       "published_at": "2023-01-16T14:12:40-05:00",
@@ -5784,7 +6818,7 @@
       ],
       "id": "greenhouse:sesai:4186612005",
       "kind": "job",
-      "last_seen": "2026-11-23T19:15:37Z",
+      "last_seen": "2026-11-30T20:16:53Z",
       "location": "Shanghai, China",
       "organization": "SES AI",
       "published_at": "2023-01-16T13:44:12-05:00",
@@ -5830,7 +6864,7 @@
       ],
       "id": "greenhouse:sesai:4495364005",
       "kind": "job",
-      "last_seen": "2026-11-23T19:15:37Z",
+      "last_seen": "2026-11-30T20:16:53Z",
       "location": "Shanghai, China",
       "organization": "SES AI",
       "published_at": "2024-11-08T10:23:35-05:00",
@@ -5876,7 +6910,7 @@
       ],
       "id": "greenhouse:xpengmotors:8520153002",
       "kind": "job",
-      "last_seen": "2026-11-23T19:15:37Z",
+      "last_seen": "2026-11-30T20:16:53Z",
       "location": "Shenzhen, China",
       "organization": "小鹏汽车",
       "published_at": "2026-04-22T21:41:41-04:00",
@@ -6175,70 +7209,70 @@
   },
   "sources": {
     "arxiv": {
-      "checked_at": "2026-11-23T19:15:37Z",
+      "checked_at": "2026-11-30T20:16:53Z",
       "error": null,
       "mode": "atom",
-      "success_at": "2026-11-23T19:15:37Z"
+      "success_at": "2026-11-30T20:16:53Z"
     },
     "github:NVlabs/sionna": {
-      "checked_at": "2026-11-23T19:15:37Z",
+      "checked_at": "2026-11-30T20:16:53Z",
       "error": null,
-      "success_at": "2026-11-23T19:15:37Z"
+      "success_at": "2026-11-30T20:16:53Z"
     },
     "github:QwenLM/Qwen3": {
-      "checked_at": "2026-11-23T19:15:37Z",
+      "checked_at": "2026-11-30T20:16:53Z",
       "error": null,
-      "success_at": "2026-11-23T19:15:37Z"
+      "success_at": "2026-11-30T20:16:53Z"
     },
     "github:amazon-science/chronos-forecasting": {
-      "checked_at": "2026-11-23T19:15:37Z",
+      "checked_at": "2026-11-30T20:16:53Z",
       "error": null,
-      "success_at": "2026-11-23T19:15:37Z"
+      "success_at": "2026-11-30T20:16:53Z"
     },
     "github:vllm-project/vllm": {
-      "checked_at": "2026-11-23T19:15:37Z",
+      "checked_at": "2026-11-30T20:16:53Z",
       "error": null,
-      "success_at": "2026-11-23T19:15:37Z"
+      "success_at": "2026-11-30T20:16:53Z"
     },
     "govuk:/government/publications/artificial-intelligence-sector-study-2025": {
-      "checked_at": "2026-11-23T19:15:37Z",
+      "checked_at": "2026-11-30T20:16:53Z",
       "error": null,
-      "success_at": "2026-11-23T19:15:37Z"
+      "success_at": "2026-11-30T20:16:53Z"
     },
     "greenhouse:alphagrepsecurities": {
-      "checked_at": "2026-11-23T19:15:37Z",
+      "checked_at": "2026-11-30T20:16:53Z",
       "error": null,
-      "success_at": "2026-11-23T19:15:37Z"
+      "success_at": "2026-11-30T20:16:53Z"
     },
     "greenhouse:anthropic": {
-      "checked_at": "2026-11-23T19:15:37Z",
+      "checked_at": "2026-11-30T20:16:53Z",
       "error": null,
-      "success_at": "2026-11-23T19:15:37Z"
+      "success_at": "2026-11-30T20:16:53Z"
     },
     "greenhouse:axq": {
-      "checked_at": "2026-11-23T19:15:37Z",
+      "checked_at": "2026-11-30T20:16:53Z",
       "error": null,
-      "success_at": "2026-11-23T19:15:37Z"
+      "success_at": "2026-11-30T20:16:53Z"
     },
     "greenhouse:rockbund": {
-      "checked_at": "2026-11-23T19:15:37Z",
+      "checked_at": "2026-11-30T20:16:53Z",
       "error": null,
-      "success_at": "2026-11-23T19:15:37Z"
+      "success_at": "2026-11-30T20:16:53Z"
     },
     "greenhouse:rzr": {
-      "checked_at": "2026-11-23T19:15:37Z",
+      "checked_at": "2026-11-30T20:16:53Z",
       "error": null,
-      "success_at": "2026-11-23T19:15:37Z"
+      "success_at": "2026-11-30T20:16:53Z"
     },
     "greenhouse:sesai": {
-      "checked_at": "2026-11-23T19:15:37Z",
+      "checked_at": "2026-11-30T20:16:53Z",
       "error": null,
-      "success_at": "2026-11-23T19:15:37Z"
+      "success_at": "2026-11-30T20:16:53Z"
     },
     "greenhouse:xpengmotors": {
-      "checked_at": "2026-11-23T19:15:37Z",
+      "checked_at": "2026-11-30T20:16:53Z",
       "error": null,
-      "success_at": "2026-11-23T19:15:37Z"
+      "success_at": "2026-11-30T20:16:53Z"
     }
   }
 }
