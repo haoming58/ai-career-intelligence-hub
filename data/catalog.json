@@ -4334,6 +4334,996 @@
       "updated_at": "2026-12-04T14:45:12Z",
       "url": "https://arxiv.org/abs/2612.07577"
     },
+    "arxiv:2612.11982": {
+      "evidence": "B",
+      "first_seen": "2026-12-15T03:40:56Z",
+      "history": [
+        {
+          "at": "2026-12-15T03:40:56Z",
+          "value": {
+            "evidence": "B",
+            "id": "arxiv:2612.11982",
+            "kind": "paper",
+            "location": "",
+            "organization": "Huanming Shen, Mengyao Xu, Jiahao Wang",
+            "published_at": "2026-12-07T19:37:20Z",
+            "region": "Global",
+            "source": "arxiv",
+            "status": "reference",
+            "summary": "",
+            "title": "FlashMEM: Bridging Agent Memory and Efficient LLM Inference",
+            "topics": [
+              "inference",
+              "research"
+            ],
+            "updated_at": "2026-12-07T19:37:20Z",
+            "url": "https://arxiv.org/abs/2612.11982"
+          }
+        }
+      ],
+      "id": "arxiv:2612.11982",
+      "kind": "paper",
+      "last_seen": "2026-12-15T03:40:56Z",
+      "location": "",
+      "organization": "Huanming Shen, Mengyao Xu, Jiahao Wang",
+      "published_at": "2026-12-07T19:37:20Z",
+      "region": "Global",
+      "source": "arxiv",
+      "status": "reference",
+      "summary": "",
+      "title": "FlashMEM: Bridging Agent Memory and Efficient LLM Inference",
+      "topics": [
+        "inference",
+        "research"
+      ],
+      "updated_at": "2026-12-07T19:37:20Z",
+      "url": "https://arxiv.org/abs/2612.11982"
+    },
+    "arxiv:2612.12285": {
+      "evidence": "B",
+      "first_seen": "2026-12-15T03:40:56Z",
+      "history": [
+        {
+          "at": "2026-12-15T03:40:56Z",
+          "value": {
+            "evidence": "B",
+            "id": "arxiv:2612.12285",
+            "kind": "paper",
+            "location": "",
+            "organization": "Zihao Tan, Sijin Yu, Yaodong Wang",
+            "published_at": "2026-12-08T01:17:58Z",
+            "region": "Global",
+            "source": "arxiv",
+            "status": "reference",
+            "summary": "",
+            "title": "TempoSteer: Learning to Compose Time with Lexical Direction Steering for LLM-Based Time Series Forecasting",
+            "topics": [
+              "research",
+              "timeseries"
+            ],
+            "updated_at": "2026-12-08T01:17:58Z",
+            "url": "https://arxiv.org/abs/2612.12285"
+          }
+        }
+      ],
+      "id": "arxiv:2612.12285",
+      "kind": "paper",
+      "last_seen": "2026-12-15T03:40:56Z",
+      "location": "",
+      "organization": "Zihao Tan, Sijin Yu, Yaodong Wang",
+      "published_at": "2026-12-08T01:17:58Z",
+      "region": "Global",
+      "source": "arxiv",
+      "status": "reference",
+      "summary": "",
+      "title": "TempoSteer: Learning to Compose Time with Lexical Direction Steering for LLM-Based Time Series Forecasting",
+      "topics": [
+        "research",
+        "timeseries"
+      ],
+      "updated_at": "2026-12-08T01:17:58Z",
+      "url": "https://arxiv.org/abs/2612.12285"
+    },
+    "arxiv:2612.12468": {
+      "evidence": "B",
+      "first_seen": "2026-12-15T03:40:56Z",
+      "history": [
+        {
+          "at": "2026-12-15T03:40:56Z",
+          "value": {
+            "evidence": "B",
+            "id": "arxiv:2612.12468",
+            "kind": "paper",
+            "location": "",
+            "organization": "Yunqi Zhang, Vassil Dimitrov, Shaileshh Bojja Venkatakrishnan",
+            "published_at": "2026-12-08T04:48:16Z",
+            "region": "Global",
+            "source": "arxiv",
+            "status": "reference",
+            "summary": "",
+            "title": "Certunda: Certified Rounding for Bit-Identical LLM Inference Across Independent Implementations",
+            "topics": [
+              "inference",
+              "research"
+            ],
+            "updated_at": "2026-12-08T04:48:16Z",
+            "url": "https://arxiv.org/abs/2612.12468"
+          }
+        }
+      ],
+      "id": "arxiv:2612.12468",
+      "kind": "paper",
+      "last_seen": "2026-12-15T03:40:56Z",
+      "location": "",
+      "organization": "Yunqi Zhang, Vassil Dimitrov, Shaileshh Bojja Venkatakrishnan",
+      "published_at": "2026-12-08T04:48:16Z",
+      "region": "Global",
+      "source": "arxiv",
+      "status": "reference",
+      "summary": "",
+      "title": "Certunda: Certified Rounding for Bit-Identical LLM Inference Across Independent Implementations",
+      "topics": [
+        "inference",
+        "research"
+      ],
+      "updated_at": "2026-12-08T04:48:16Z",
+      "url": "https://arxiv.org/abs/2612.12468"
+    },
+    "arxiv:2612.12700": {
+      "evidence": "B",
+      "first_seen": "2026-12-15T03:40:56Z",
+      "history": [
+        {
+          "at": "2026-12-15T03:40:56Z",
+          "value": {
+            "evidence": "B",
+            "id": "arxiv:2612.12700",
+            "kind": "paper",
+            "location": "",
+            "organization": "Yuchen Liu, Binhang Qi, Hailong Sun",
+            "published_at": "2026-12-08T08:08:57Z",
+            "region": "Global",
+            "source": "arxiv",
+            "status": "reference",
+            "summary": "",
+            "title": "TS-Merging:Temporal Feature-Aware Dynamic Model Merging for Time Series Forecasting",
+            "topics": [
+              "research",
+              "timeseries"
+            ],
+            "updated_at": "2026-12-09T06:35:33Z",
+            "url": "https://arxiv.org/abs/2612.12700"
+          }
+        }
+      ],
+      "id": "arxiv:2612.12700",
+      "kind": "paper",
+      "last_seen": "2026-12-15T03:40:56Z",
+      "location": "",
+      "organization": "Yuchen Liu, Binhang Qi, Hailong Sun",
+      "published_at": "2026-12-08T08:08:57Z",
+      "region": "Global",
+      "source": "arxiv",
+      "status": "reference",
+      "summary": "",
+      "title": "TS-Merging:Temporal Feature-Aware Dynamic Model Merging for Time Series Forecasting",
+      "topics": [
+        "research",
+        "timeseries"
+      ],
+      "updated_at": "2026-12-09T06:35:33Z",
+      "url": "https://arxiv.org/abs/2612.12700"
+    },
+    "arxiv:2612.13503": {
+      "evidence": "B",
+      "first_seen": "2026-12-15T03:40:56Z",
+      "history": [
+        {
+          "at": "2026-12-15T03:40:56Z",
+          "value": {
+            "evidence": "B",
+            "id": "arxiv:2612.13503",
+            "kind": "paper",
+            "location": "",
+            "organization": "Shusen Ma, Yingjie Shen, Haizhou Liang",
+            "published_at": "2026-12-08T16:59:28Z",
+            "region": "Global",
+            "source": "arxiv",
+            "status": "reference",
+            "summary": "",
+            "title": "CISMix: Channel-Independent Encoding and Support-Aware Channel Mixing for Irregular Time Series Forecasting",
+            "topics": [
+              "research",
+              "timeseries"
+            ],
+            "updated_at": "2026-12-08T16:59:28Z",
+            "url": "https://arxiv.org/abs/2612.13503"
+          }
+        }
+      ],
+      "id": "arxiv:2612.13503",
+      "kind": "paper",
+      "last_seen": "2026-12-15T03:40:56Z",
+      "location": "",
+      "organization": "Shusen Ma, Yingjie Shen, Haizhou Liang",
+      "published_at": "2026-12-08T16:59:28Z",
+      "region": "Global",
+      "source": "arxiv",
+      "status": "reference",
+      "summary": "",
+      "title": "CISMix: Channel-Independent Encoding and Support-Aware Channel Mixing for Irregular Time Series Forecasting",
+      "topics": [
+        "research",
+        "timeseries"
+      ],
+      "updated_at": "2026-12-08T16:59:28Z",
+      "url": "https://arxiv.org/abs/2612.13503"
+    },
+    "arxiv:2612.13597": {
+      "evidence": "B",
+      "first_seen": "2026-12-15T03:40:56Z",
+      "history": [
+        {
+          "at": "2026-12-15T03:40:56Z",
+          "value": {
+            "evidence": "B",
+            "id": "arxiv:2612.13597",
+            "kind": "paper",
+            "location": "",
+            "organization": "Branden Murray, Brendan Artley, Fatih Ozturk",
+            "published_at": "2026-12-08T17:57:48Z",
+            "region": "Global",
+            "source": "arxiv",
+            "status": "reference",
+            "summary": "",
+            "title": "TimeH2O: A Foundation Model for Time Series Forecasting",
+            "topics": [
+              "research",
+              "timeseries"
+            ],
+            "updated_at": "2026-12-08T17:57:48Z",
+            "url": "https://arxiv.org/abs/2612.13597"
+          }
+        }
+      ],
+      "id": "arxiv:2612.13597",
+      "kind": "paper",
+      "last_seen": "2026-12-15T03:40:56Z",
+      "location": "",
+      "organization": "Branden Murray, Brendan Artley, Fatih Ozturk",
+      "published_at": "2026-12-08T17:57:48Z",
+      "region": "Global",
+      "source": "arxiv",
+      "status": "reference",
+      "summary": "",
+      "title": "TimeH2O: A Foundation Model for Time Series Forecasting",
+      "topics": [
+        "research",
+        "timeseries"
+      ],
+      "updated_at": "2026-12-08T17:57:48Z",
+      "url": "https://arxiv.org/abs/2612.13597"
+    },
+    "arxiv:2612.13901": {
+      "evidence": "B",
+      "first_seen": "2026-12-15T03:40:56Z",
+      "history": [
+        {
+          "at": "2026-12-15T03:40:56Z",
+          "value": {
+            "evidence": "B",
+            "id": "arxiv:2612.13901",
+            "kind": "paper",
+            "location": "",
+            "organization": "Songyuan Li, Ahmed M. Abdelmoniem",
+            "published_at": "2026-12-08T19:25:51Z",
+            "region": "Global",
+            "source": "arxiv",
+            "status": "reference",
+            "summary": "",
+            "title": "ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum",
+            "topics": [
+              "inference",
+              "research"
+            ],
+            "updated_at": "2026-12-08T19:25:51Z",
+            "url": "https://arxiv.org/abs/2612.13901"
+          }
+        }
+      ],
+      "id": "arxiv:2612.13901",
+      "kind": "paper",
+      "last_seen": "2026-12-15T03:40:56Z",
+      "location": "",
+      "organization": "Songyuan Li, Ahmed M. Abdelmoniem",
+      "published_at": "2026-12-08T19:25:51Z",
+      "region": "Global",
+      "source": "arxiv",
+      "status": "reference",
+      "summary": "",
+      "title": "ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum",
+      "topics": [
+        "inference",
+        "research"
+      ],
+      "updated_at": "2026-12-08T19:25:51Z",
+      "url": "https://arxiv.org/abs/2612.13901"
+    },
+    "arxiv:2612.14203": {
+      "evidence": "B",
+      "first_seen": "2026-12-15T03:40:56Z",
+      "history": [
+        {
+          "at": "2026-12-15T03:40:56Z",
+          "value": {
+            "evidence": "B",
+            "id": "arxiv:2612.14203",
+            "kind": "paper",
+            "location": "",
+            "organization": "Furong Peng, Zhaotong Meng, Enshuang Wang",
+            "published_at": "2026-12-09T02:33:16Z",
+            "region": "Global",
+            "source": "arxiv",
+            "status": "reference",
+            "summary": "",
+            "title": "HeteroMix: Dominance-Aware Time-Frequency Fusion for Heterogeneous Multivariate Time Series Forecasting",
+            "topics": [
+              "research",
+              "timeseries"
+            ],
+            "updated_at": "2026-12-09T02:33:16Z",
+            "url": "https://arxiv.org/abs/2612.14203"
+          }
+        }
+      ],
+      "id": "arxiv:2612.14203",
+      "kind": "paper",
+      "last_seen": "2026-12-15T03:40:56Z",
+      "location": "",
+      "organization": "Furong Peng, Zhaotong Meng, Enshuang Wang",
+      "published_at": "2026-12-09T02:33:16Z",
+      "region": "Global",
+      "source": "arxiv",
+      "status": "reference",
+      "summary": "",
+      "title": "HeteroMix: Dominance-Aware Time-Frequency Fusion for Heterogeneous Multivariate Time Series Forecasting",
+      "topics": [
+        "research",
+        "timeseries"
+      ],
+      "updated_at": "2026-12-09T02:33:16Z",
+      "url": "https://arxiv.org/abs/2612.14203"
+    },
+    "arxiv:2612.14213": {
+      "evidence": "B",
+      "first_seen": "2026-12-15T03:40:56Z",
+      "history": [
+        {
+          "at": "2026-12-15T03:40:56Z",
+          "value": {
+            "evidence": "B",
+            "id": "arxiv:2612.14213",
+            "kind": "paper",
+            "location": "",
+            "organization": "Yong Wu, GuoZhi Zhao, TengTeng Zhang",
+            "published_at": "2026-12-09T02:49:56Z",
+            "region": "Global",
+            "source": "arxiv",
+            "status": "reference",
+            "summary": "",
+            "title": "TESS: Template-Enhanced Speculative Sampling for High-Performance LLM Inference",
+            "topics": [
+              "inference",
+              "research"
+            ],
+            "updated_at": "2026-12-09T02:49:56Z",
+            "url": "https://arxiv.org/abs/2612.14213"
+          }
+        }
+      ],
+      "id": "arxiv:2612.14213",
+      "kind": "paper",
+      "last_seen": "2026-12-15T03:40:56Z",
+      "location": "",
+      "organization": "Yong Wu, GuoZhi Zhao, TengTeng Zhang",
+      "published_at": "2026-12-09T02:49:56Z",
+      "region": "Global",
+      "source": "arxiv",
+      "status": "reference",
+      "summary": "",
+      "title": "TESS: Template-Enhanced Speculative Sampling for High-Performance LLM Inference",
+      "topics": [
+        "inference",
+        "research"
+      ],
+      "updated_at": "2026-12-09T02:49:56Z",
+      "url": "https://arxiv.org/abs/2612.14213"
+    },
+    "arxiv:2612.14279": {
+      "evidence": "B",
+      "first_seen": "2026-12-15T03:40:56Z",
+      "history": [
+        {
+          "at": "2026-12-15T03:40:56Z",
+          "value": {
+            "evidence": "B",
+            "id": "arxiv:2612.14279",
+            "kind": "paper",
+            "location": "",
+            "organization": "Quan Li, Qimei Cui, Xinchen Lyu",
+            "published_at": "2026-12-09T04:04:22Z",
+            "region": "Global",
+            "source": "arxiv",
+            "status": "reference",
+            "summary": "",
+            "title": "AtFree: Evidence Selection Before Prefill for Long-Context LLM Inference",
+            "topics": [
+              "inference",
+              "research"
+            ],
+            "updated_at": "2026-12-09T04:04:22Z",
+            "url": "https://arxiv.org/abs/2612.14279"
+          }
+        }
+      ],
+      "id": "arxiv:2612.14279",
+      "kind": "paper",
+      "last_seen": "2026-12-15T03:40:56Z",
+      "location": "",
+      "organization": "Quan Li, Qimei Cui, Xinchen Lyu",
+      "published_at": "2026-12-09T04:04:22Z",
+      "region": "Global",
+      "source": "arxiv",
+      "status": "reference",
+      "summary": "",
+      "title": "AtFree: Evidence Selection Before Prefill for Long-Context LLM Inference",
+      "topics": [
+        "inference",
+        "research"
+      ],
+      "updated_at": "2026-12-09T04:04:22Z",
+      "url": "https://arxiv.org/abs/2612.14279"
+    },
+    "arxiv:2612.14411": {
+      "evidence": "B",
+      "first_seen": "2026-12-15T03:40:56Z",
+      "history": [
+        {
+          "at": "2026-12-15T03:40:56Z",
+          "value": {
+            "evidence": "B",
+            "id": "arxiv:2612.14411",
+            "kind": "paper",
+            "location": "",
+            "organization": "Feiyang Wu, Zhuohang Bian, Youwei Zhuo",
+            "published_at": "2026-12-09T06:11:07Z",
+            "region": "Global",
+            "source": "arxiv",
+            "status": "reference",
+            "summary": "",
+            "title": "StateCake: Compiling Versioned Recurrent State for Branched LLM Inference",
+            "topics": [
+              "inference",
+              "research"
+            ],
+            "updated_at": "2026-12-09T06:11:07Z",
+            "url": "https://arxiv.org/abs/2612.14411"
+          }
+        }
+      ],
+      "id": "arxiv:2612.14411",
+      "kind": "paper",
+      "last_seen": "2026-12-15T03:40:56Z",
+      "location": "",
+      "organization": "Feiyang Wu, Zhuohang Bian, Youwei Zhuo",
+      "published_at": "2026-12-09T06:11:07Z",
+      "region": "Global",
+      "source": "arxiv",
+      "status": "reference",
+      "summary": "",
+      "title": "StateCake: Compiling Versioned Recurrent State for Branched LLM Inference",
+      "topics": [
+        "inference",
+        "research"
+      ],
+      "updated_at": "2026-12-09T06:11:07Z",
+      "url": "https://arxiv.org/abs/2612.14411"
+    },
+    "arxiv:2612.15218": {
+      "evidence": "B",
+      "first_seen": "2026-12-15T03:40:56Z",
+      "history": [
+        {
+          "at": "2026-12-15T03:40:56Z",
+          "value": {
+            "evidence": "B",
+            "id": "arxiv:2612.15218",
+            "kind": "paper",
+            "location": "",
+            "organization": "Weijie Zhu, Bin Xu, Zezhi Shao",
+            "published_at": "2026-12-09T16:06:03Z",
+            "region": "Global",
+            "source": "arxiv",
+            "status": "reference",
+            "summary": "",
+            "title": "ManiDF: A Manifold Distortion Field for Irregular Multivariate Time Series Forecasting",
+            "topics": [
+              "research",
+              "timeseries"
+            ],
+            "updated_at": "2026-12-09T16:06:03Z",
+            "url": "https://arxiv.org/abs/2612.15218"
+          }
+        }
+      ],
+      "id": "arxiv:2612.15218",
+      "kind": "paper",
+      "last_seen": "2026-12-15T03:40:56Z",
+      "location": "",
+      "organization": "Weijie Zhu, Bin Xu, Zezhi Shao",
+      "published_at": "2026-12-09T16:06:03Z",
+      "region": "Global",
+      "source": "arxiv",
+      "status": "reference",
+      "summary": "",
+      "title": "ManiDF: A Manifold Distortion Field for Irregular Multivariate Time Series Forecasting",
+      "topics": [
+        "research",
+        "timeseries"
+      ],
+      "updated_at": "2026-12-09T16:06:03Z",
+      "url": "https://arxiv.org/abs/2612.15218"
+    },
+    "arxiv:2612.15731": {
+      "evidence": "B",
+      "first_seen": "2026-12-15T03:40:56Z",
+      "history": [
+        {
+          "at": "2026-12-15T03:40:56Z",
+          "value": {
+            "evidence": "B",
+            "id": "arxiv:2612.15731",
+            "kind": "paper",
+            "location": "",
+            "organization": "Zifan He, Rui Ma, Yang Wang",
+            "published_at": "2026-12-09T19:44:45Z",
+            "region": "Global",
+            "source": "arxiv",
+            "status": "reference",
+            "summary": "",
+            "title": "HeteroLLM: Efficient Deployment Framework for Fine-grained Disaggregated LLM Inference",
+            "topics": [
+              "inference",
+              "research"
+            ],
+            "updated_at": "2026-12-09T19:44:45Z",
+            "url": "https://arxiv.org/abs/2612.15731"
+          }
+        }
+      ],
+      "id": "arxiv:2612.15731",
+      "kind": "paper",
+      "last_seen": "2026-12-15T03:40:56Z",
+      "location": "",
+      "organization": "Zifan He, Rui Ma, Yang Wang",
+      "published_at": "2026-12-09T19:44:45Z",
+      "region": "Global",
+      "source": "arxiv",
+      "status": "reference",
+      "summary": "",
+      "title": "HeteroLLM: Efficient Deployment Framework for Fine-grained Disaggregated LLM Inference",
+      "topics": [
+        "inference",
+        "research"
+      ],
+      "updated_at": "2026-12-09T19:44:45Z",
+      "url": "https://arxiv.org/abs/2612.15731"
+    },
+    "arxiv:2612.16000": {
+      "evidence": "B",
+      "first_seen": "2026-12-15T03:40:56Z",
+      "history": [
+        {
+          "at": "2026-12-15T03:40:56Z",
+          "value": {
+            "evidence": "B",
+            "id": "arxiv:2612.16000",
+            "kind": "paper",
+            "location": "",
+            "organization": "Yichen Wang, Yuetao Jiang, Bin Liang",
+            "published_at": "2026-12-10T02:12:11Z",
+            "region": "Global",
+            "source": "arxiv",
+            "status": "reference",
+            "summary": "",
+            "title": "SwiftReboot: Fast LLM Inference Engine Restart through Fine-Grained Resource Reuse",
+            "topics": [
+              "inference",
+              "research"
+            ],
+            "updated_at": "2026-12-12T10:09:12Z",
+            "url": "https://arxiv.org/abs/2612.16000"
+          }
+        }
+      ],
+      "id": "arxiv:2612.16000",
+      "kind": "paper",
+      "last_seen": "2026-12-15T03:40:56Z",
+      "location": "",
+      "organization": "Yichen Wang, Yuetao Jiang, Bin Liang",
+      "published_at": "2026-12-10T02:12:11Z",
+      "region": "Global",
+      "source": "arxiv",
+      "status": "reference",
+      "summary": "",
+      "title": "SwiftReboot: Fast LLM Inference Engine Restart through Fine-Grained Resource Reuse",
+      "topics": [
+        "inference",
+        "research"
+      ],
+      "updated_at": "2026-12-12T10:09:12Z",
+      "url": "https://arxiv.org/abs/2612.16000"
+    },
+    "arxiv:2612.16402": {
+      "evidence": "B",
+      "first_seen": "2026-12-15T03:40:56Z",
+      "history": [
+        {
+          "at": "2026-12-15T03:40:56Z",
+          "value": {
+            "evidence": "B",
+            "id": "arxiv:2612.16402",
+            "kind": "paper",
+            "location": "",
+            "organization": "Zeshen Li, Fangming Zhao, Zihan Chen",
+            "published_at": "2026-12-10T09:19:58Z",
+            "region": "Global",
+            "source": "arxiv",
+            "status": "reference",
+            "summary": "",
+            "title": "Joint KV Cache Scheduling and Resource Allocation for Collaborative LLM Inference in Wireless Edge Networks",
+            "topics": [
+              "inference",
+              "research"
+            ],
+            "updated_at": "2026-12-10T09:19:58Z",
+            "url": "https://arxiv.org/abs/2612.16402"
+          }
+        }
+      ],
+      "id": "arxiv:2612.16402",
+      "kind": "paper",
+      "last_seen": "2026-12-15T03:40:56Z",
+      "location": "",
+      "organization": "Zeshen Li, Fangming Zhao, Zihan Chen",
+      "published_at": "2026-12-10T09:19:58Z",
+      "region": "Global",
+      "source": "arxiv",
+      "status": "reference",
+      "summary": "",
+      "title": "Joint KV Cache Scheduling and Resource Allocation for Collaborative LLM Inference in Wireless Edge Networks",
+      "topics": [
+        "inference",
+        "research"
+      ],
+      "updated_at": "2026-12-10T09:19:58Z",
+      "url": "https://arxiv.org/abs/2612.16402"
+    },
+    "arxiv:2612.17137": {
+      "evidence": "B",
+      "first_seen": "2026-12-15T03:40:56Z",
+      "history": [
+        {
+          "at": "2026-12-15T03:40:56Z",
+          "value": {
+            "evidence": "B",
+            "id": "arxiv:2612.17137",
+            "kind": "paper",
+            "location": "",
+            "organization": "Hakam Atassi, Noa Zilberman, Amro Awad",
+            "published_at": "2026-12-10T17:15:23Z",
+            "region": "Global",
+            "source": "arxiv",
+            "status": "reference",
+            "summary": "",
+            "title": "Latency Tolerant Integration of High-Bandwidth Flash for Capacity-Intensive LLM Inference on a Single GPU",
+            "topics": [
+              "inference",
+              "research"
+            ],
+            "updated_at": "2026-12-10T17:15:23Z",
+            "url": "https://arxiv.org/abs/2612.17137"
+          }
+        }
+      ],
+      "id": "arxiv:2612.17137",
+      "kind": "paper",
+      "last_seen": "2026-12-15T03:40:56Z",
+      "location": "",
+      "organization": "Hakam Atassi, Noa Zilberman, Amro Awad",
+      "published_at": "2026-12-10T17:15:23Z",
+      "region": "Global",
+      "source": "arxiv",
+      "status": "reference",
+      "summary": "",
+      "title": "Latency Tolerant Integration of High-Bandwidth Flash for Capacity-Intensive LLM Inference on a Single GPU",
+      "topics": [
+        "inference",
+        "research"
+      ],
+      "updated_at": "2026-12-10T17:15:23Z",
+      "url": "https://arxiv.org/abs/2612.17137"
+    },
+    "arxiv:2612.17570": {
+      "evidence": "B",
+      "first_seen": "2026-12-15T03:40:56Z",
+      "history": [
+        {
+          "at": "2026-12-15T03:40:56Z",
+          "value": {
+            "evidence": "B",
+            "id": "arxiv:2612.17570",
+            "kind": "paper",
+            "location": "",
+            "organization": "Prajwal Singhania, Emir Gencer, Abhinav Bhatele",
+            "published_at": "2026-12-10T19:15:40Z",
+            "region": "Global",
+            "source": "arxiv",
+            "status": "reference",
+            "summary": "",
+            "title": "Evaluating Parallelism Strategies in LLM Inference via Performance Modeling and Benchmarking",
+            "topics": [
+              "inference",
+              "research"
+            ],
+            "updated_at": "2026-12-10T19:15:40Z",
+            "url": "https://arxiv.org/abs/2612.17570"
+          }
+        }
+      ],
+      "id": "arxiv:2612.17570",
+      "kind": "paper",
+      "last_seen": "2026-12-15T03:40:56Z",
+      "location": "",
+      "organization": "Prajwal Singhania, Emir Gencer, Abhinav Bhatele",
+      "published_at": "2026-12-10T19:15:40Z",
+      "region": "Global",
+      "source": "arxiv",
+      "status": "reference",
+      "summary": "",
+      "title": "Evaluating Parallelism Strategies in LLM Inference via Performance Modeling and Benchmarking",
+      "topics": [
+        "inference",
+        "research"
+      ],
+      "updated_at": "2026-12-10T19:15:40Z",
+      "url": "https://arxiv.org/abs/2612.17570"
+    },
+    "arxiv:2612.18018": {
+      "evidence": "B",
+      "first_seen": "2026-12-15T03:40:56Z",
+      "history": [
+        {
+          "at": "2026-12-15T03:40:56Z",
+          "value": {
+            "evidence": "B",
+            "id": "arxiv:2612.18018",
+            "kind": "paper",
+            "location": "",
+            "organization": "Ting Sun, Yixuan Qiu, Yanru Li",
+            "published_at": "2026-12-11T06:04:05Z",
+            "region": "Global",
+            "source": "arxiv",
+            "status": "reference",
+            "summary": "",
+            "title": "No More Engine Support Required: Turning Any PyTorch Model into Fast LLM Inference",
+            "topics": [
+              "inference",
+              "research"
+            ],
+            "updated_at": "2026-12-11T06:04:05Z",
+            "url": "https://arxiv.org/abs/2612.18018"
+          }
+        }
+      ],
+      "id": "arxiv:2612.18018",
+      "kind": "paper",
+      "last_seen": "2026-12-15T03:40:56Z",
+      "location": "",
+      "organization": "Ting Sun, Yixuan Qiu, Yanru Li",
+      "published_at": "2026-12-11T06:04:05Z",
+      "region": "Global",
+      "source": "arxiv",
+      "status": "reference",
+      "summary": "",
+      "title": "No More Engine Support Required: Turning Any PyTorch Model into Fast LLM Inference",
+      "topics": [
+        "inference",
+        "research"
+      ],
+      "updated_at": "2026-12-11T06:04:05Z",
+      "url": "https://arxiv.org/abs/2612.18018"
+    },
+    "arxiv:2612.18035": {
+      "evidence": "B",
+      "first_seen": "2026-12-15T03:40:56Z",
+      "history": [
+        {
+          "at": "2026-12-15T03:40:56Z",
+          "value": {
+            "evidence": "B",
+            "id": "arxiv:2612.18035",
+            "kind": "paper",
+            "location": "",
+            "organization": "Boshi Gao, Yianan Li, Yian Zha",
+            "published_at": "2026-12-11T06:24:31Z",
+            "region": "Global",
+            "source": "arxiv",
+            "status": "reference",
+            "summary": "",
+            "title": "Spectral Test-Time Adaptation for Multivariate Time Series Forecasting",
+            "topics": [
+              "research",
+              "timeseries"
+            ],
+            "updated_at": "2026-12-11T06:24:31Z",
+            "url": "https://arxiv.org/abs/2612.18035"
+          }
+        }
+      ],
+      "id": "arxiv:2612.18035",
+      "kind": "paper",
+      "last_seen": "2026-12-15T03:40:56Z",
+      "location": "",
+      "organization": "Boshi Gao, Yianan Li, Yian Zha",
+      "published_at": "2026-12-11T06:24:31Z",
+      "region": "Global",
+      "source": "arxiv",
+      "status": "reference",
+      "summary": "",
+      "title": "Spectral Test-Time Adaptation for Multivariate Time Series Forecasting",
+      "topics": [
+        "research",
+        "timeseries"
+      ],
+      "updated_at": "2026-12-11T06:24:31Z",
+      "url": "https://arxiv.org/abs/2612.18035"
+    },
+    "arxiv:2612.19208": {
+      "evidence": "B",
+      "first_seen": "2026-12-15T03:40:56Z",
+      "history": [
+        {
+          "at": "2026-12-15T03:40:56Z",
+          "value": {
+            "evidence": "B",
+            "id": "arxiv:2612.19208",
+            "kind": "paper",
+            "location": "",
+            "organization": "Songze Li, Yijun Yu, Hao Guo",
+            "published_at": "2026-12-11T05:59:09Z",
+            "region": "Global",
+            "source": "arxiv",
+            "status": "reference",
+            "summary": "",
+            "title": "AttnShield: Detecting Prompt-Injection Attacks on Private LLM Inference",
+            "topics": [
+              "inference",
+              "research"
+            ],
+            "updated_at": "2026-12-11T05:59:09Z",
+            "url": "https://arxiv.org/abs/2612.19208"
+          }
+        }
+      ],
+      "id": "arxiv:2612.19208",
+      "kind": "paper",
+      "last_seen": "2026-12-15T03:40:56Z",
+      "location": "",
+      "organization": "Songze Li, Yijun Yu, Hao Guo",
+      "published_at": "2026-12-11T05:59:09Z",
+      "region": "Global",
+      "source": "arxiv",
+      "status": "reference",
+      "summary": "",
+      "title": "AttnShield: Detecting Prompt-Injection Attacks on Private LLM Inference",
+      "topics": [
+        "inference",
+        "research"
+      ],
+      "updated_at": "2026-12-11T05:59:09Z",
+      "url": "https://arxiv.org/abs/2612.19208"
+    },
+    "arxiv:2612.19702": {
+      "evidence": "B",
+      "first_seen": "2026-12-15T03:40:56Z",
+      "history": [
+        {
+          "at": "2026-12-15T03:40:56Z",
+          "value": {
+            "evidence": "B",
+            "id": "arxiv:2612.19702",
+            "kind": "paper",
+            "location": "",
+            "organization": "Yongwoo Oh, Hyoungshick Kim",
+            "published_at": "2026-12-12T06:39:07Z",
+            "region": "Global",
+            "source": "arxiv",
+            "status": "reference",
+            "summary": "",
+            "title": "CKKStream: Memory-Efficient Fully Homomorphic LLM Inference via Quantized Plaintext Streaming",
+            "topics": [
+              "inference",
+              "research"
+            ],
+            "updated_at": "2026-12-12T06:39:07Z",
+            "url": "https://arxiv.org/abs/2612.19702"
+          }
+        }
+      ],
+      "id": "arxiv:2612.19702",
+      "kind": "paper",
+      "last_seen": "2026-12-15T03:40:56Z",
+      "location": "",
+      "organization": "Yongwoo Oh, Hyoungshick Kim",
+      "published_at": "2026-12-12T06:39:07Z",
+      "region": "Global",
+      "source": "arxiv",
+      "status": "reference",
+      "summary": "",
+      "title": "CKKStream: Memory-Efficient Fully Homomorphic LLM Inference via Quantized Plaintext Streaming",
+      "topics": [
+        "inference",
+        "research"
+      ],
+      "updated_at": "2026-12-12T06:39:07Z",
+      "url": "https://arxiv.org/abs/2612.19702"
+    },
+    "arxiv:2612.19725": {
+      "evidence": "B",
+      "first_seen": "2026-12-15T03:40:56Z",
+      "history": [
+        {
+          "at": "2026-12-15T03:40:56Z",
+          "value": {
+            "evidence": "B",
+            "id": "arxiv:2612.19725",
+            "kind": "paper",
+            "location": "",
+            "organization": "Jiaming Cheng, Duong Tung Nguyen",
+            "published_at": "2026-12-12T07:18:44Z",
+            "region": "Global",
+            "source": "arxiv",
+            "status": "reference",
+            "summary": "",
+            "title": "Dynamic Model Placement for Edge LLM Inference: Benefits and Operating Limits",
+            "topics": [
+              "inference",
+              "research"
+            ],
+            "updated_at": "2026-12-12T07:18:44Z",
+            "url": "https://arxiv.org/abs/2612.19725"
+          }
+        }
+      ],
+      "id": "arxiv:2612.19725",
+      "kind": "paper",
+      "last_seen": "2026-12-15T03:40:56Z",
+      "location": "",
+      "organization": "Jiaming Cheng, Duong Tung Nguyen",
+      "published_at": "2026-12-12T07:18:44Z",
+      "region": "Global",
+      "source": "arxiv",
+      "status": "reference",
+      "summary": "",
+      "title": "Dynamic Model Placement for Edge LLM Inference: Benefits and Operating Limits",
+      "topics": [
+        "inference",
+        "research"
+      ],
+      "updated_at": "2026-12-12T07:18:44Z",
+      "url": "https://arxiv.org/abs/2612.19725"
+    },
     "baidu:J100728": {
       "evidence": "A",
       "first_seen": "2026-11-11T19:30:02Z",
@@ -5956,11 +6946,33 @@
             "updated_at": "2026-12-05T07:19:14Z",
             "url": "https://github.com/amazon-science/chronos-forecasting"
           }
+        },
+        {
+          "at": "2026-12-15T03:40:56Z",
+          "value": {
+            "evidence": "A",
+            "id": "github:amazon-science/chronos-forecasting",
+            "kind": "project",
+            "location": "",
+            "organization": "amazon-science",
+            "published_at": "2024-02-23T10:35:42Z",
+            "region": "Global",
+            "source": "github",
+            "status": "reference",
+            "summary": "Amazon Science 的预训练时序预测模型与推理接口。可用于概率预测和零样本基准。",
+            "title": "amazon-science/chronos-forecasting",
+            "topics": [
+              "timeseries",
+              "research"
+            ],
+            "updated_at": "2026-12-14T18:33:31Z",
+            "url": "https://github.com/amazon-science/chronos-forecasting"
+          }
         }
       ],
       "id": "github:amazon-science/chronos-forecasting",
       "kind": "project",
-      "last_seen": "2026-12-07T20:47:50Z",
+      "last_seen": "2026-12-15T03:40:56Z",
       "location": "",
       "organization": "amazon-science",
       "published_at": "2024-02-23T10:35:42Z",
@@ -5973,7 +6985,7 @@
         "timeseries",
         "research"
       ],
-      "updated_at": "2026-12-05T07:19:14Z",
+      "updated_at": "2026-12-14T18:33:31Z",
       "url": "https://github.com/amazon-science/chronos-forecasting"
     },
     "github:nvlabs/sionna": {
@@ -6045,11 +7057,33 @@
             "updated_at": "2026-12-02T16:09:47Z",
             "url": "https://github.com/NVlabs/sionna"
           }
+        },
+        {
+          "at": "2026-12-15T03:40:56Z",
+          "value": {
+            "evidence": "A",
+            "id": "github:nvlabs/sionna",
+            "kind": "project",
+            "location": "",
+            "organization": "NVlabs",
+            "published_at": "2022-02-15T19:55:30Z",
+            "region": "Global",
+            "source": "github",
+            "status": "reference",
+            "summary": "通信系统仿真库，可构建链路级基准和学习型接收机实验。",
+            "title": "NVlabs/sionna",
+            "topics": [
+              "telecom",
+              "research"
+            ],
+            "updated_at": "2026-12-08T12:30:41Z",
+            "url": "https://github.com/NVlabs/sionna"
+          }
         }
       ],
       "id": "github:nvlabs/sionna",
       "kind": "project",
-      "last_seen": "2026-12-07T20:47:50Z",
+      "last_seen": "2026-12-15T03:40:56Z",
       "location": "",
       "organization": "NVlabs",
       "published_at": "2022-02-15T19:55:30Z",
@@ -6062,7 +7096,7 @@
         "telecom",
         "research"
       ],
-      "updated_at": "2026-12-02T16:09:47Z",
+      "updated_at": "2026-12-08T12:30:41Z",
       "url": "https://github.com/NVlabs/sionna"
     },
     "github:qwenlm/qwen3": {
@@ -6116,7 +7150,7 @@
       ],
       "id": "github:qwenlm/qwen3",
       "kind": "project",
-      "last_seen": "2026-12-07T20:47:50Z",
+      "last_seen": "2026-12-15T03:40:56Z",
       "location": "",
       "organization": "QwenLM",
       "published_at": "2024-02-05T05:45:08Z",
@@ -6311,11 +7345,33 @@
             "updated_at": "2026-12-07T20:08:18Z",
             "url": "https://github.com/vllm-project/vllm"
           }
+        },
+        {
+          "at": "2026-12-15T03:40:56Z",
+          "value": {
+            "evidence": "A",
+            "id": "github:vllm-project/vllm",
+            "kind": "project",
+            "location": "",
+            "organization": "vllm-project",
+            "published_at": "2023-02-09T11:23:20Z",
+            "region": "Global",
+            "source": "github",
+            "status": "reference",
+            "summary": "大模型推理与服务引擎，可用于测试吞吐、排队延迟与 KV 缓存行为。",
+            "title": "vllm-project/vllm",
+            "topics": [
+              "inference",
+              "mle"
+            ],
+            "updated_at": "2026-12-15T03:36:51Z",
+            "url": "https://github.com/vllm-project/vllm"
+          }
         }
       ],
       "id": "github:vllm-project/vllm",
       "kind": "project",
-      "last_seen": "2026-12-07T20:47:50Z",
+      "last_seen": "2026-12-15T03:40:56Z",
       "location": "",
       "organization": "vllm-project",
       "published_at": "2023-02-09T11:23:20Z",
@@ -6328,7 +7384,7 @@
         "inference",
         "mle"
       ],
-      "updated_at": "2026-12-07T20:08:18Z",
+      "updated_at": "2026-12-15T03:36:51Z",
       "url": "https://github.com/vllm-project/vllm"
     },
     "govcn:ai-plus-2025": {
@@ -6425,7 +7481,7 @@
       ],
       "id": "govuk:artificial-intelligence-sector-study-2025",
       "kind": "report",
-      "last_seen": "2026-12-07T20:47:50Z",
+      "last_seen": "2026-12-15T03:40:56Z",
       "location": "",
       "organization": "GOV.UK",
       "published_at": "2026-10-29T16:41:56+00:00",
@@ -6471,7 +7527,7 @@
       ],
       "id": "greenhouse:alphagrepsecurities:5335169002",
       "kind": "job",
-      "last_seen": "2026-12-07T20:47:50Z",
+      "last_seen": "2026-12-15T03:40:56Z",
       "location": "Shanghai",
       "organization": "AlphaGrep",
       "published_at": "2021-07-14T04:17:58-04:00",
@@ -6577,11 +7633,33 @@
             "updated_at": "2026-12-01T13:29:50-05:00",
             "url": "https://job-boards.greenhouse.io/anthropic/jobs/4938436008"
           }
+        },
+        {
+          "at": "2026-12-15T03:40:56Z",
+          "value": {
+            "department": "AI Research & Engineering",
+            "evidence": "A",
+            "id": "greenhouse:anthropic:4938436008",
+            "kind": "job",
+            "location": "London, UK",
+            "organization": "Anthropic",
+            "published_at": "2025-09-30T16:38:17-04:00",
+            "region": "UK",
+            "source": "greenhouse:anthropic",
+            "status": "listed",
+            "summary": "负责规模化预训练的性能、可靠性、硬件诊断和实验。",
+            "title": "Research Engineer, Pretraining Scaling - London",
+            "topics": [
+              "research"
+            ],
+            "updated_at": "2026-12-10T15:06:58-05:00",
+            "url": "https://job-boards.greenhouse.io/anthropic/jobs/4938436008"
+          }
         }
       ],
       "id": "greenhouse:anthropic:4938436008",
       "kind": "job",
-      "last_seen": "2026-12-07T20:47:50Z",
+      "last_seen": "2026-12-15T03:40:56Z",
       "location": "London, UK",
       "organization": "Anthropic",
       "published_at": "2025-09-30T16:38:17-04:00",
@@ -6593,7 +7671,7 @@
       "topics": [
         "research"
       ],
-      "updated_at": "2026-12-01T13:29:50-05:00",
+      "updated_at": "2026-12-10T15:06:58-05:00",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/4938436008"
     },
     "greenhouse:anthropic:5097742008": {
@@ -6732,11 +7810,34 @@
             "updated_at": "2026-12-01T13:29:50-05:00",
             "url": "https://job-boards.greenhouse.io/anthropic/jobs/5115935008"
           }
+        },
+        {
+          "at": "2026-12-15T03:40:56Z",
+          "value": {
+            "department": "AI Research & Engineering",
+            "evidence": "A",
+            "id": "greenhouse:anthropic:5115935008",
+            "kind": "job",
+            "location": "London, UK",
+            "organization": "Anthropic",
+            "published_at": "2026-02-11T12:34:39-05:00",
+            "region": "UK",
+            "source": "greenhouse:anthropic",
+            "status": "listed",
+            "summary": "",
+            "title": "Research Engineer, Machine Learning (Reinforcement Learning)",
+            "topics": [
+              "mle",
+              "research"
+            ],
+            "updated_at": "2026-12-10T15:06:58-05:00",
+            "url": "https://job-boards.greenhouse.io/anthropic/jobs/5115935008"
+          }
         }
       ],
       "id": "greenhouse:anthropic:5115935008",
       "kind": "job",
-      "last_seen": "2026-12-07T20:47:50Z",
+      "last_seen": "2026-12-15T03:40:56Z",
       "location": "London, UK",
       "organization": "Anthropic",
       "published_at": "2026-02-11T12:34:39-05:00",
@@ -6749,7 +7850,7 @@
         "mle",
         "research"
       ],
-      "updated_at": "2026-12-01T13:29:50-05:00",
+      "updated_at": "2026-12-10T15:06:58-05:00",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5115935008"
     },
     "greenhouse:anthropic:5119713008": {
@@ -6821,11 +7922,33 @@
             "updated_at": "2026-12-01T13:29:50-05:00",
             "url": "https://job-boards.greenhouse.io/anthropic/jobs/5119713008"
           }
+        },
+        {
+          "at": "2026-12-15T03:40:56Z",
+          "value": {
+            "department": "AI Research & Engineering",
+            "evidence": "A",
+            "id": "greenhouse:anthropic:5119713008",
+            "kind": "job",
+            "location": "London, UK",
+            "organization": "Anthropic",
+            "published_at": "2026-02-16T19:22:51-05:00",
+            "region": "UK",
+            "source": "greenhouse:anthropic",
+            "status": "listed",
+            "summary": "",
+            "title": "Research Engineer, Pretraining",
+            "topics": [
+              "research"
+            ],
+            "updated_at": "2026-12-10T15:06:58-05:00",
+            "url": "https://job-boards.greenhouse.io/anthropic/jobs/5119713008"
+          }
         }
       ],
       "id": "greenhouse:anthropic:5119713008",
       "kind": "job",
-      "last_seen": "2026-12-07T20:47:50Z",
+      "last_seen": "2026-12-15T03:40:56Z",
       "location": "London, UK",
       "organization": "Anthropic",
       "published_at": "2026-02-16T19:22:51-05:00",
@@ -6837,7 +7960,7 @@
       "topics": [
         "research"
       ],
-      "updated_at": "2026-12-01T13:29:50-05:00",
+      "updated_at": "2026-12-10T15:06:58-05:00",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5119713008"
     },
     "greenhouse:anthropic:5198074008": {
@@ -6912,11 +8035,34 @@
             "updated_at": "2026-12-01T13:29:50-05:00",
             "url": "https://job-boards.greenhouse.io/anthropic/jobs/5198074008"
           }
+        },
+        {
+          "at": "2026-12-15T03:40:56Z",
+          "value": {
+            "department": "AI Research & Engineering",
+            "evidence": "A",
+            "id": "greenhouse:anthropic:5198074008",
+            "kind": "job",
+            "location": "London, UK",
+            "organization": "Anthropic",
+            "published_at": "2026-04-23T10:43:13-04:00",
+            "region": "UK",
+            "source": "greenhouse:anthropic",
+            "status": "listed",
+            "summary": "",
+            "title": "Research Engineer, Machine Learning (RL Velocity)",
+            "topics": [
+              "mle",
+              "research"
+            ],
+            "updated_at": "2026-12-10T15:06:58-05:00",
+            "url": "https://job-boards.greenhouse.io/anthropic/jobs/5198074008"
+          }
         }
       ],
       "id": "greenhouse:anthropic:5198074008",
       "kind": "job",
-      "last_seen": "2026-12-07T20:47:50Z",
+      "last_seen": "2026-12-15T03:40:56Z",
       "location": "London, UK",
       "organization": "Anthropic",
       "published_at": "2026-04-23T10:43:13-04:00",
@@ -6929,7 +8075,7 @@
         "mle",
         "research"
       ],
-      "updated_at": "2026-12-01T13:29:50-05:00",
+      "updated_at": "2026-12-10T15:06:58-05:00",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5198074008"
     },
     "greenhouse:anthropic:5264619008": {
@@ -7023,11 +8169,33 @@
             "updated_at": "2026-12-07T08:40:34-05:00",
             "url": "https://job-boards.greenhouse.io/anthropic/jobs/5264619008"
           }
+        },
+        {
+          "at": "2026-12-15T03:40:56Z",
+          "value": {
+            "department": "AI Research & Engineering",
+            "evidence": "A",
+            "id": "greenhouse:anthropic:5264619008",
+            "kind": "job",
+            "location": "London, UK",
+            "organization": "Anthropic",
+            "published_at": "2026-06-22T07:06:02-04:00",
+            "region": "UK",
+            "source": "greenhouse:anthropic",
+            "status": "listed",
+            "summary": "",
+            "title": "Research Engineer, RL Scaling Science",
+            "topics": [
+              "research"
+            ],
+            "updated_at": "2026-12-10T15:06:58-05:00",
+            "url": "https://job-boards.greenhouse.io/anthropic/jobs/5264619008"
+          }
         }
       ],
       "id": "greenhouse:anthropic:5264619008",
       "kind": "job",
-      "last_seen": "2026-12-07T20:47:50Z",
+      "last_seen": "2026-12-15T03:40:56Z",
       "location": "London, UK",
       "organization": "Anthropic",
       "published_at": "2026-06-22T07:06:02-04:00",
@@ -7039,7 +8207,7 @@
       "topics": [
         "research"
       ],
-      "updated_at": "2026-12-07T08:40:34-05:00",
+      "updated_at": "2026-12-10T15:06:58-05:00",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5264619008"
     },
     "greenhouse:anthropic:5385634008": {
@@ -7111,11 +8279,33 @@
             "updated_at": "2026-12-01T13:29:50-05:00",
             "url": "https://job-boards.greenhouse.io/anthropic/jobs/5385634008"
           }
+        },
+        {
+          "at": "2026-12-15T03:40:56Z",
+          "value": {
+            "department": "Applied AI",
+            "evidence": "A",
+            "id": "greenhouse:anthropic:5385634008",
+            "kind": "job",
+            "location": "London, UK",
+            "organization": "Anthropic",
+            "published_at": "2026-08-13T11:33:27-04:00",
+            "region": "UK",
+            "source": "greenhouse:anthropic",
+            "status": "listed",
+            "summary": "",
+            "title": "Manager, Forward Deployed Engineering",
+            "topics": [
+              "applied"
+            ],
+            "updated_at": "2026-12-10T15:06:58-05:00",
+            "url": "https://job-boards.greenhouse.io/anthropic/jobs/5385634008"
+          }
         }
       ],
       "id": "greenhouse:anthropic:5385634008",
       "kind": "job",
-      "last_seen": "2026-12-07T20:47:50Z",
+      "last_seen": "2026-12-15T03:40:56Z",
       "location": "London, UK",
       "organization": "Anthropic",
       "published_at": "2026-08-13T11:33:27-04:00",
@@ -7127,8 +8317,53 @@
       "topics": [
         "applied"
       ],
-      "updated_at": "2026-12-01T13:29:50-05:00",
+      "updated_at": "2026-12-10T15:06:58-05:00",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5385634008"
+    },
+    "greenhouse:anthropic:5390774008": {
+      "department": "Applied AI",
+      "evidence": "A",
+      "first_seen": "2026-12-15T03:40:56Z",
+      "history": [
+        {
+          "at": "2026-12-15T03:40:56Z",
+          "value": {
+            "department": "Applied AI",
+            "evidence": "A",
+            "id": "greenhouse:anthropic:5390774008",
+            "kind": "job",
+            "location": "London, UK",
+            "organization": "Anthropic",
+            "published_at": "2026-12-11T16:12:20-05:00",
+            "region": "UK",
+            "source": "greenhouse:anthropic",
+            "status": "listed",
+            "summary": "",
+            "title": "Manager, Applied AI Engineer Specialists",
+            "topics": [
+              "applied"
+            ],
+            "updated_at": "2026-12-11T16:12:20-05:00",
+            "url": "https://job-boards.greenhouse.io/anthropic/jobs/5390774008"
+          }
+        }
+      ],
+      "id": "greenhouse:anthropic:5390774008",
+      "kind": "job",
+      "last_seen": "2026-12-15T03:40:56Z",
+      "location": "London, UK",
+      "organization": "Anthropic",
+      "published_at": "2026-12-11T16:12:20-05:00",
+      "region": "UK",
+      "source": "greenhouse:anthropic",
+      "status": "listed",
+      "summary": "",
+      "title": "Manager, Applied AI Engineer Specialists",
+      "topics": [
+        "applied"
+      ],
+      "updated_at": "2026-12-11T16:12:20-05:00",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5390774008"
     },
     "greenhouse:anthropic:5423029008": {
       "department": "Applied AI",
@@ -7199,11 +8434,33 @@
             "updated_at": "2026-12-01T13:29:50-05:00",
             "url": "https://job-boards.greenhouse.io/anthropic/jobs/5423029008"
           }
+        },
+        {
+          "at": "2026-12-15T03:40:56Z",
+          "value": {
+            "department": "Applied AI",
+            "evidence": "A",
+            "id": "greenhouse:anthropic:5423029008",
+            "kind": "job",
+            "location": "London, UK",
+            "organization": "Anthropic",
+            "published_at": "2026-09-14T05:07:58-04:00",
+            "region": "UK",
+            "source": "greenhouse:anthropic",
+            "status": "listed",
+            "summary": "",
+            "title": "Forward Deployed Engineer",
+            "topics": [
+              "applied"
+            ],
+            "updated_at": "2026-12-10T15:06:58-05:00",
+            "url": "https://job-boards.greenhouse.io/anthropic/jobs/5423029008"
+          }
         }
       ],
       "id": "greenhouse:anthropic:5423029008",
       "kind": "job",
-      "last_seen": "2026-12-07T20:47:50Z",
+      "last_seen": "2026-12-15T03:40:56Z",
       "location": "London, UK",
       "organization": "Anthropic",
       "published_at": "2026-09-14T05:07:58-04:00",
@@ -7215,7 +8472,7 @@
       "topics": [
         "applied"
       ],
-      "updated_at": "2026-12-01T13:29:50-05:00",
+      "updated_at": "2026-12-10T15:06:58-05:00",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5423029008"
     },
     "greenhouse:anthropic:5432575008": {
@@ -7287,11 +8544,33 @@
             "updated_at": "2026-12-01T13:29:50-05:00",
             "url": "https://job-boards.greenhouse.io/anthropic/jobs/5432575008"
           }
+        },
+        {
+          "at": "2026-12-15T03:40:56Z",
+          "value": {
+            "department": "Applied AI",
+            "evidence": "A",
+            "id": "greenhouse:anthropic:5432575008",
+            "kind": "job",
+            "location": "London, UK",
+            "organization": "Anthropic",
+            "published_at": "2026-09-23T05:01:26-04:00",
+            "region": "UK",
+            "source": "greenhouse:anthropic",
+            "status": "listed",
+            "summary": "",
+            "title": "Applied AI Engineer, Startups",
+            "topics": [
+              "applied"
+            ],
+            "updated_at": "2026-12-10T15:06:58-05:00",
+            "url": "https://job-boards.greenhouse.io/anthropic/jobs/5432575008"
+          }
         }
       ],
       "id": "greenhouse:anthropic:5432575008",
       "kind": "job",
-      "last_seen": "2026-12-07T20:47:50Z",
+      "last_seen": "2026-12-15T03:40:56Z",
       "location": "London, UK",
       "organization": "Anthropic",
       "published_at": "2026-09-23T05:01:26-04:00",
@@ -7303,7 +8582,7 @@
       "topics": [
         "applied"
       ],
-      "updated_at": "2026-12-01T13:29:50-05:00",
+      "updated_at": "2026-12-10T15:06:58-05:00",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5432575008"
     },
     "greenhouse:anthropic:5439169008": {
@@ -7463,6 +8742,28 @@
             "updated_at": "2026-12-01T13:29:50-05:00",
             "url": "https://job-boards.greenhouse.io/anthropic/jobs/5440821008"
           }
+        },
+        {
+          "at": "2026-12-15T03:40:56Z",
+          "value": {
+            "department": "Applied AI",
+            "evidence": "A",
+            "id": "greenhouse:anthropic:5440821008",
+            "kind": "job",
+            "location": "London, UK",
+            "organization": "Anthropic",
+            "published_at": "2026-10-13T07:46:09-04:00",
+            "region": "UK",
+            "source": "greenhouse:anthropic",
+            "status": "unlisted",
+            "summary": "",
+            "title": "Applied AI Engineer, Beneficial Deployments (Lab Automation)",
+            "topics": [
+              "applied"
+            ],
+            "updated_at": "2026-12-01T13:29:50-05:00",
+            "url": "https://job-boards.greenhouse.io/anthropic/jobs/5440821008"
+          }
         }
       ],
       "id": "greenhouse:anthropic:5440821008",
@@ -7473,7 +8774,7 @@
       "published_at": "2026-10-13T07:46:09-04:00",
       "region": "UK",
       "source": "greenhouse:anthropic",
-      "status": "listed",
+      "status": "unlisted",
       "summary": "",
       "title": "Applied AI Engineer, Beneficial Deployments (Lab Automation)",
       "topics": [
@@ -7551,11 +8852,33 @@
             "updated_at": "2026-12-01T13:29:50-05:00",
             "url": "https://job-boards.greenhouse.io/anthropic/jobs/5445760008"
           }
+        },
+        {
+          "at": "2026-12-15T03:40:56Z",
+          "value": {
+            "department": "Applied AI",
+            "evidence": "A",
+            "id": "greenhouse:anthropic:5445760008",
+            "kind": "job",
+            "location": "London, UK",
+            "organization": "Anthropic",
+            "published_at": "2026-10-06T16:06:00-04:00",
+            "region": "UK",
+            "source": "greenhouse:anthropic",
+            "status": "listed",
+            "summary": "",
+            "title": "Applied AI Engineer, Beneficial Deployments (Clinical Development, Rare and Neglected Diseases)",
+            "topics": [
+              "applied"
+            ],
+            "updated_at": "2026-12-10T15:06:58-05:00",
+            "url": "https://job-boards.greenhouse.io/anthropic/jobs/5445760008"
+          }
         }
       ],
       "id": "greenhouse:anthropic:5445760008",
       "kind": "job",
-      "last_seen": "2026-12-07T20:47:50Z",
+      "last_seen": "2026-12-15T03:40:56Z",
       "location": "London, UK",
       "organization": "Anthropic",
       "published_at": "2026-10-06T16:06:00-04:00",
@@ -7567,7 +8890,7 @@
       "topics": [
         "applied"
       ],
-      "updated_at": "2026-12-01T13:29:50-05:00",
+      "updated_at": "2026-12-10T15:06:58-05:00",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5445760008"
     },
     "greenhouse:anthropic:5477416008": {
@@ -7618,11 +8941,33 @@
             "updated_at": "2026-12-01T13:29:50-05:00",
             "url": "https://job-boards.greenhouse.io/anthropic/jobs/5477416008"
           }
+        },
+        {
+          "at": "2026-12-15T03:40:56Z",
+          "value": {
+            "department": "Safeguards (Trust & Safety)",
+            "evidence": "A",
+            "id": "greenhouse:anthropic:5477416008",
+            "kind": "job",
+            "location": "London, UK",
+            "organization": "Anthropic",
+            "published_at": "2026-11-16T16:28:41-05:00",
+            "region": "UK",
+            "source": "greenhouse:anthropic",
+            "status": "listed",
+            "summary": "",
+            "title": "Research Engineer, AI Monitoring",
+            "topics": [
+              "research"
+            ],
+            "updated_at": "2026-12-10T15:06:58-05:00",
+            "url": "https://job-boards.greenhouse.io/anthropic/jobs/5477416008"
+          }
         }
       ],
       "id": "greenhouse:anthropic:5477416008",
       "kind": "job",
-      "last_seen": "2026-12-07T20:47:50Z",
+      "last_seen": "2026-12-15T03:40:56Z",
       "location": "London, UK",
       "organization": "Anthropic",
       "published_at": "2026-11-16T16:28:41-05:00",
@@ -7634,7 +8979,7 @@
       "topics": [
         "research"
       ],
-      "updated_at": "2026-12-01T13:29:50-05:00",
+      "updated_at": "2026-12-10T15:06:58-05:00",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5477416008"
     },
     "greenhouse:axq:5215193004": {
@@ -7667,7 +9012,7 @@
       ],
       "id": "greenhouse:axq:5215193004",
       "kind": "job",
-      "last_seen": "2026-12-07T20:47:50Z",
+      "last_seen": "2026-12-15T03:40:56Z",
       "location": "Beijing; Shanghai",
       "organization": "安贤投资（AXQ Capital）",
       "published_at": "2024-06-25T05:09:41-04:00",
@@ -7713,7 +9058,7 @@
       ],
       "id": "greenhouse:axq:5635911004",
       "kind": "job",
-      "last_seen": "2026-12-07T20:47:50Z",
+      "last_seen": "2026-12-15T03:40:56Z",
       "location": "Shanghai",
       "organization": "安贤投资（AXQ Capital）",
       "published_at": "2025-08-31T08:52:54-04:00",
@@ -7759,7 +9104,7 @@
       ],
       "id": "greenhouse:axq:5636192004",
       "kind": "job",
-      "last_seen": "2026-12-07T20:47:50Z",
+      "last_seen": "2026-12-15T03:40:56Z",
       "location": "Shanghai",
       "organization": "安贤投资（AXQ Capital）",
       "published_at": "2025-08-31T08:28:33-04:00",
@@ -7804,7 +9149,7 @@
       ],
       "id": "greenhouse:axq:6147008004",
       "kind": "job",
-      "last_seen": "2026-12-07T20:47:50Z",
+      "last_seen": "2026-12-15T03:40:56Z",
       "location": "Shanghai",
       "organization": "安贤投资（AXQ Capital）",
       "published_at": "2026-08-19T06:04:59-04:00",
@@ -7849,7 +9194,7 @@
       ],
       "id": "greenhouse:axq:6225198004",
       "kind": "job",
-      "last_seen": "2026-12-07T20:47:50Z",
+      "last_seen": "2026-12-15T03:40:56Z",
       "location": "Beijing",
       "organization": "安贤投资（AXQ Capital）",
       "published_at": "2026-10-15T06:05:46-04:00",
@@ -7890,11 +9235,33 @@
             "updated_at": "2026-12-03T02:12:24-05:00",
             "url": "https://job-boards.eu.greenhouse.io/rockbund/jobs/4609554101"
           }
+        },
+        {
+          "at": "2026-12-15T03:40:56Z",
+          "value": {
+            "department": "Trading",
+            "evidence": "A",
+            "id": "greenhouse:rockbund:4609554101",
+            "kind": "job",
+            "location": "Shenzhen",
+            "organization": "Rock Bund Capital",
+            "published_at": "2025-06-22T23:30:36-04:00",
+            "region": "CN",
+            "source": "greenhouse:rockbund",
+            "status": "listed",
+            "summary": "",
+            "title": "Quantitative Researcher",
+            "topics": [
+              "research"
+            ],
+            "updated_at": "2026-12-11T01:09:11-05:00",
+            "url": "https://job-boards.eu.greenhouse.io/rockbund/jobs/4609554101"
+          }
         }
       ],
       "id": "greenhouse:rockbund:4609554101",
       "kind": "job",
-      "last_seen": "2026-12-07T20:47:50Z",
+      "last_seen": "2026-12-15T03:40:56Z",
       "location": "Shenzhen",
       "organization": "Rock Bund Capital",
       "published_at": "2025-06-22T23:30:36-04:00",
@@ -7906,7 +9273,7 @@
       "topics": [
         "research"
       ],
-      "updated_at": "2026-12-03T02:12:24-05:00",
+      "updated_at": "2026-12-11T01:09:11-05:00",
       "url": "https://job-boards.eu.greenhouse.io/rockbund/jobs/4609554101"
     },
     "greenhouse:rockbund:4752134101": {
@@ -8002,6 +9369,28 @@
             "updated_at": "2026-06-01T19:54:09-04:00",
             "url": "https://job-boards.greenhouse.io/rzr/jobs/4146505009"
           }
+        },
+        {
+          "at": "2026-12-15T03:40:56Z",
+          "value": {
+            "department": "Machine Learning",
+            "evidence": "A",
+            "id": "greenhouse:rzr:4146505009",
+            "kind": "job",
+            "location": "Beijing, China",
+            "organization": "RZR Global",
+            "published_at": "2026-02-23T23:54:41-05:00",
+            "region": "CN",
+            "source": "greenhouse:rzr",
+            "status": "unlisted",
+            "summary": "",
+            "title": "Machine Learning Engineer",
+            "topics": [
+              "mle"
+            ],
+            "updated_at": "2026-06-01T19:54:09-04:00",
+            "url": "https://job-boards.greenhouse.io/rzr/jobs/4146505009"
+          }
         }
       ],
       "id": "greenhouse:rzr:4146505009",
@@ -8012,7 +9401,7 @@
       "published_at": "2026-02-23T23:54:41-05:00",
       "region": "CN",
       "source": "greenhouse:rzr",
-      "status": "listed",
+      "status": "unlisted",
       "summary": "",
       "title": "Machine Learning Engineer",
       "topics": [
@@ -8118,7 +9507,7 @@
       ],
       "id": "greenhouse:sesai:4186609005",
       "kind": "job",
-      "last_seen": "2026-12-07T20:47:50Z",
+      "last_seen": "2026-12-15T03:40:56Z",
       "location": "Shanghai, China",
       "organization": "SES AI",
       "published_at": "2023-01-16T14:12:40-05:00",
@@ -8163,7 +9552,7 @@
       ],
       "id": "greenhouse:sesai:4186612005",
       "kind": "job",
-      "last_seen": "2026-12-07T20:47:50Z",
+      "last_seen": "2026-12-15T03:40:56Z",
       "location": "Shanghai, China",
       "organization": "SES AI",
       "published_at": "2023-01-16T13:44:12-05:00",
@@ -8209,7 +9598,7 @@
       ],
       "id": "greenhouse:sesai:4495364005",
       "kind": "job",
-      "last_seen": "2026-12-07T20:47:50Z",
+      "last_seen": "2026-12-15T03:40:56Z",
       "location": "Shanghai, China",
       "organization": "SES AI",
       "published_at": "2024-11-08T10:23:35-05:00",
@@ -8255,7 +9644,7 @@
       ],
       "id": "greenhouse:xpengmotors:8520153002",
       "kind": "job",
-      "last_seen": "2026-12-07T20:47:50Z",
+      "last_seen": "2026-12-15T03:40:56Z",
       "location": "Shenzhen, China",
       "organization": "小鹏汽车",
       "published_at": "2026-04-22T21:41:41-04:00",
@@ -8554,70 +9943,70 @@
   },
   "sources": {
     "arxiv": {
-      "checked_at": "2026-12-07T20:47:50Z",
+      "checked_at": "2026-12-15T03:40:56Z",
       "error": null,
       "mode": "atom",
-      "success_at": "2026-12-07T20:47:50Z"
+      "success_at": "2026-12-15T03:40:56Z"
     },
     "github:NVlabs/sionna": {
-      "checked_at": "2026-12-07T20:47:50Z",
+      "checked_at": "2026-12-15T03:40:56Z",
       "error": null,
-      "success_at": "2026-12-07T20:47:50Z"
+      "success_at": "2026-12-15T03:40:56Z"
     },
     "github:QwenLM/Qwen3": {
-      "checked_at": "2026-12-07T20:47:50Z",
+      "checked_at": "2026-12-15T03:40:56Z",
       "error": null,
-      "success_at": "2026-12-07T20:47:50Z"
+      "success_at": "2026-12-15T03:40:56Z"
     },
     "github:amazon-science/chronos-forecasting": {
-      "checked_at": "2026-12-07T20:47:50Z",
+      "checked_at": "2026-12-15T03:40:56Z",
       "error": null,
-      "success_at": "2026-12-07T20:47:50Z"
+      "success_at": "2026-12-15T03:40:56Z"
     },
     "github:vllm-project/vllm": {
-      "checked_at": "2026-12-07T20:47:50Z",
+      "checked_at": "2026-12-15T03:40:56Z",
       "error": null,
-      "success_at": "2026-12-07T20:47:50Z"
+      "success_at": "2026-12-15T03:40:56Z"
     },
     "govuk:/government/publications/artificial-intelligence-sector-study-2025": {
-      "checked_at": "2026-12-07T20:47:50Z",
+      "checked_at": "2026-12-15T03:40:56Z",
       "error": null,
-      "success_at": "2026-12-07T20:47:50Z"
+      "success_at": "2026-12-15T03:40:56Z"
     },
     "greenhouse:alphagrepsecurities": {
-      "checked_at": "2026-12-07T20:47:50Z",
+      "checked_at": "2026-12-15T03:40:56Z",
       "error": null,
-      "success_at": "2026-12-07T20:47:50Z"
+      "success_at": "2026-12-15T03:40:56Z"
     },
     "greenhouse:anthropic": {
-      "checked_at": "2026-12-07T20:47:50Z",
+      "checked_at": "2026-12-15T03:40:56Z",
       "error": null,
-      "success_at": "2026-12-07T20:47:50Z"
+      "success_at": "2026-12-15T03:40:56Z"
     },
     "greenhouse:axq": {
-      "checked_at": "2026-12-07T20:47:50Z",
+      "checked_at": "2026-12-15T03:40:56Z",
       "error": null,
-      "success_at": "2026-12-07T20:47:50Z"
+      "success_at": "2026-12-15T03:40:56Z"
     },
     "greenhouse:rockbund": {
-      "checked_at": "2026-12-07T20:47:50Z",
+      "checked_at": "2026-12-15T03:40:56Z",
       "error": null,
-      "success_at": "2026-12-07T20:47:50Z"
+      "success_at": "2026-12-15T03:40:56Z"
     },
     "greenhouse:rzr": {
-      "checked_at": "2026-12-07T20:47:50Z",
+      "checked_at": "2026-12-15T03:40:56Z",
       "error": null,
-      "success_at": "2026-12-07T20:47:50Z"
+      "success_at": "2026-12-15T03:40:56Z"
     },
     "greenhouse:sesai": {
-      "checked_at": "2026-12-07T20:47:50Z",
+      "checked_at": "2026-12-15T03:40:56Z",
       "error": null,
-      "success_at": "2026-12-07T20:47:50Z"
+      "success_at": "2026-12-15T03:40:56Z"
     },
     "greenhouse:xpengmotors": {
-      "checked_at": "2026-12-07T20:47:50Z",
+      "checked_at": "2026-12-15T03:40:56Z",
       "error": null,
-      "success_at": "2026-12-07T20:47:50Z"
+      "success_at": "2026-12-15T03:40:56Z"
     }
   }
 }
